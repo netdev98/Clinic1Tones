@@ -20,7 +20,6 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 .obtn{background:#fff;border:1.5px solid #2B2238;color:#2B2238}
 .glass{background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.95);backdrop-filter:blur(18px);box-shadow:0 30px 60px -36px rgba(90,70,90,.25),inset 0 1px 0 #fff}
 .orb{position:absolute;border-radius:50%;pointer-events:none}
-.bubble{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0%,rgba(255,255,255,.9) 12%,rgba(238,228,224,.75) 45%,rgba(218,210,222,.6) 75%,rgba(226,214,200,.55) 100%);box-shadow:inset -10px -14px 30px rgba(140,120,140,.2),0 30px 50px -24px rgba(120,100,110,.3)}
 .ph{background:linear-gradient(150deg,#EFE7E4,#E8E4EB);display:flex;align-items:center;justify-content:center;color:#8A7A99;font-size:11px;font-weight:700;letter-spacing:.2em}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -53,8 +52,6 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 <div class="orb" aria-hidden="true" style="width:820px;height:820px;left:-260px;top:-200px;background:radial-gradient(circle,rgba(240,222,216,.7),rgba(240,222,216,0) 65%)"></div>
 <div class="orb" aria-hidden="true" style="width:760px;height:760px;right:-200px;top:-120px;background:radial-gradient(circle,rgba(226,220,232,.7),rgba(226,220,232,0) 65%)"></div>
 <div class="orb" aria-hidden="true" style="width:620px;height:620px;left:30%;top:380px;background:radial-gradient(circle,rgba(240,228,214,.7),rgba(240,228,214,0) 65%)"></div>
-<div class="bubble float2" aria-hidden="true" style="width:120px;height:120px;left:44%;top:150px"></div>
-<div class="bubble float2" aria-hidden="true" style="width:54px;height:54px;left:6%;top:600px"></div>
 
 <div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-top:72px;padding-bottom:110px">
 <div style="display:flex;flex-direction:column;gap:26px">
@@ -73,7 +70,6 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 <img src="img/vials.jpg" alt="TONE's Clinic 填充與皮膚療程" style="width:100%;height:100%;object-fit:cover;object-position:42% 50%">
 <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(240,225,220,.12),rgba(220,215,230,.1))"></div>
 </div>
-<div class="bubble float2" aria-hidden="true" style="width:92px;height:92px;right:0;top:0"></div>
 <a href="#specials" class="glass" style="position:absolute;left:-10px;bottom:24px;display:flex;align-items:center;gap:16px;padding:16px 22px 16px 16px;border-radius:28px;max-width:330px">
 <span style="width:72px;height:72px;flex:none;border-radius:22px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1"><span style="font-size:26px;font-weight:900">50%</span><span style="font-size:10px;font-weight:700;margin-top:3px">最高</span></span>
 <span><span class="lab" style="font-size:10px">12月限定 · 12/1–12/30</span><span style="display:block;font-size:18px;font-weight:800;margin-top:4px">年終 Secret Shop</span><span style="display:block;font-size:13px;color:#5B4A6B">8 項療程限時優惠 →</span></span>
@@ -203,8 +199,8 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 <a href="#contact" style="position:relative;border-radius:36px;overflow:hidden;min-height:460px;grid-row:span 2;display:flex;align-items:flex-end;padding:26px;box-sizing:border-box"><img src="img/vials.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="glass" style="position:relative;border-radius:24px;padding:20px;width:100%;box-sizing:border-box"><span class="lab" style="font-size:10px">01 · Filler Design</span><span style="display:block;font-size:26px;font-weight:900;margin-top:4px">填充設計</span><span style="display:block;font-size:13px;line-height:1.7;color:#5B4A6B;margin-top:4px">在支撐點建立支撐，而不是表面填充。</span></span></a>
 <a href="#contact" style="position:relative;border-radius:36px;overflow:hidden;min-height:220px;display:flex;align-items:flex-end;padding:22px;box-sizing:border-box"><img src="img/device.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="pill" style="position:relative;font-size:14px;color:#2B2238">02 · 拉提緊緻 ↗</span></a>
 <a href="#contact" style="position:relative;border-radius:36px;overflow:hidden;min-height:220px;display:flex;align-items:flex-end;padding:22px;box-sizing:border-box"><img src="img/serum.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="pill" style="position:relative;font-size:14px;color:#2B2238">03 · 水光與注射 ↗</span></a>
-<a href="#contact" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#EFE5E2,#E7E3EB);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="bubble" aria-hidden="true" style="width:110px;height:110px;right:-20px;top:-20px"></span><span class="lab" style="font-size:10px">04 · Exosome</span><span><span style="display:block;font-size:24px;font-weight:900">Metacell 外泌體</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">取自您自身血漿，當次活化回輸。</span></span></a>
-<a href="#contact" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#F1E8DE,#EFE5E2);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="bubble" aria-hidden="true" style="width:80px;height:80px;right:20px;bottom:-24px"></span><span class="lab" style="font-size:10px">05 · Skin &amp; Laser</span><span><span style="display:block;font-size:24px;font-weight:900">皮膚與雷射</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">膚色、膚質與除毛，配合您的首爾行程。</span></span></a>
+<a href="#contact" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#EFE5E2,#E7E3EB);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="lab" style="font-size:10px">04 · Exosome</span><span><span style="display:block;font-size:24px;font-weight:900">Metacell 外泌體</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">取自您自身血漿，當次活化回輸。</span></span></a>
+<a href="#contact" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#F1E8DE,#EFE5E2);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="lab" style="font-size:10px">05 · Skin &amp; Laser</span><span><span style="display:block;font-size:24px;font-weight:900">皮膚與雷射</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">膚色、膚質與除毛，配合您的首爾行程。</span></span></a>
 </div>
 </div></section>
 
@@ -330,7 +326,6 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 </div>
 </div>
 <div id="contact" style="position:relative;border-radius:36px;padding:40px;display:flex;flex-direction:column;gap:18px;background:linear-gradient(150deg,#E9DEDA,#E3DEE8 60%,#ECE2D7);color:#2B2238;overflow:hidden">
-<span class="bubble" aria-hidden="true" style="width:150px;height:150px;right:-30px;top:-30px"></span>
 <span class="lab" style="color:#6A5568">✦ Contact · 聯絡院長</span>
 <h3 style="position:relative;margin:0;font-size:38px;font-weight:900;line-height:1.25">傳三張照片，<br>24小時內親自回覆</h3>
 <p style="margin:0;font-size:14px;line-height:1.8;color:#3E2F4D">正面、45度、側面各一張，梁院長親自回覆治療思路。諮詢完全免費。</p>
