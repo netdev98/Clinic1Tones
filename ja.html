@@ -12,6 +12,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://drjayzero.com/">
 <link rel="alternate" hreflang="zh-Hans" href="https://drjayzero.com/sc.html">
 <link rel="alternate" hreflang="ja" href="https://drjayzero.com/ja.html">
+<link rel="alternate" hreflang="ko" href="https://drjayzero.com/ko.html">
 <link rel="alternate" hreflang="id" href="https://drjayzero.com/id.html">
 <link rel="alternate" hreflang="x-default" href="https://drjayzero.com/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -55,7 +56,34 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 @media(max-width:560px){.h1{font-size:31px!important;line-height:1.35!important}.h2{font-size:28px!important;line-height:1.3!important}.h2 span{font-size:inherit!important}#concerns .g3{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#concerns .g3>a{padding:16px!important}.pricerow{flex-wrap:wrap}}
 </style>
 
-<style>@media(max-width:400px){header a[hreflang]{padding:6px 6px!important}header .wrap>div{padding:0 8px 0 16px!important;gap:8px!important}header .wrap>div>a>span:first-child{font-size:19px!important}}.nav{gap:22px!important;font-size:14px!important}.nav a,.hb,header .btn{white-space:nowrap}@media(max-width:1320px){.nav{display:none!important}}.mnav{display:none}@media(max-width:1320px){.mnav{display:flex;gap:8px;overflow-x:auto;padding:10px 18px 2px;scrollbar-width:none}.mnav::-webkit-scrollbar{display:none}.mnav a{flex:none;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.9);color:#2B2238;font-size:13px;font-weight:700;box-shadow:0 8px 20px -14px rgba(0,0,0,.4)}}.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:980px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.cgrid{grid-template-columns:minmax(0,1fr)}}</style>
+<style>
+header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
+.nav{gap:22px!important;font-size:14px!important}.nav a,.hb,header .btn,.logo{white-space:nowrap}
+@media(max-width:1480px){header .srf{display:none!important}}
+@media(max-width:1200px){.nav{display:none!important}}
+.mnav{display:none}
+@media(max-width:1200px){.mnav{display:flex;gap:8px;overflow-x:auto;padding:10px 18px 2px;scrollbar-width:none;max-width:1320px;margin:0 auto}.mnav::-webkit-scrollbar{display:none}.mnav a{flex:none;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.92);color:#2B2238;font-size:13px;font-weight:700;box-shadow:0 8px 20px -14px rgba(0,0,0,.4)}}
+.lsel{position:relative}.lsel summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-weight:800;white-space:nowrap;user-select:none}
+.lsel summary::-webkit-details-marker{display:none}.lsel summary svg{transition:transform .2s}.lsel[open] summary svg{transform:rotate(180deg)}
+.lsel .lm{position:absolute;right:0;top:calc(100% + 10px);z-index:20;min-width:170px;background:#fff;border-radius:18px;padding:6px;box-shadow:0 24px 50px -18px rgba(43,34,56,.45);display:flex;flex-direction:column}
+.lsel .lm a{padding:10px 14px;border-radius:12px;font-size:14px;font-weight:700;color:#2B2238;white-space:nowrap}.lsel .lm a:hover{background:#F4EFF2}.lsel .lm a[aria-current]{background:#2B2238;color:#fff}
+.lsel.dk summary{background:#2B2238}
+@media(max-width:760px){header .wrap{padding:0 12px!important}header .wrap>div{min-height:58px!important;padding:0 8px 0 20px!important;gap:10px!important}.logo{font-size:18px!important}
+#top>.wrap{padding-top:22px!important;padding-bottom:56px!important;gap:28px!important}#top .pill{font-size:12px;padding:7px 12px}}
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1100px){.cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.ccard{background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:22px;padding:8px;box-shadow:0 20px 40px -30px rgba(90,70,90,.35)}
+.cimg{position:relative;aspect-ratio:9/8;border-radius:16px;overflow:hidden;background:#EFE7E4;touch-action:pan-y}
+.hdl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.ctx{padding:10px 6px 4px}.ctx small{display:block;font-size:10.5px;font-weight:800;color:#7A6478}.ctx b{display:block;font-size:14.5px;font-weight:800;margin-top:3px;line-height:1.35}
+.ctx span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.55;color:#6A5E75;margin-top:4px}
+@media(max-width:760px){.ctx span{display:none}.ctx b{font-size:13px}.ccard{border-radius:18px;padding:6px}.cimg{border-radius:13px}}
+.pager{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:24px;flex-wrap:wrap}
+.pager button{min-width:40px;height:40px;padding:0 12px;border-radius:999px;border:1px solid #E2DCE3;background:#fff;color:#2B2238;font:800 14px inherit;font-family:inherit;cursor:pointer}
+.pager button[aria-current]{background:#2B2238;border-color:#2B2238;color:#fff}.pager button:disabled{opacity:.35;cursor:default}
+#visit [data-map] iframe{min-height:300px}
+</style>
 </head>
 <body>
 
@@ -66,10 +94,10 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 <header style="position:sticky;top:0;z-index:5;padding:14px 0">
 <div class="wrap">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;padding:0 10px 0 28px;border-radius:999px;background:#2B2238;color:#fff;box-shadow:0 24px 50px -24px rgba(43,34,56,.65)">
-<a href="#top" style="display:flex;align-items:baseline;gap:10px;color:#fff"><span style="font-size:22px;font-weight:800;letter-spacing:.08em">TONE<span style="color:#D9B9A8">'</span>S</span><span class="hb srf" style="font-size:18px;font-style:italic;color:#D8CCD9">by Dr. Jay</span></a>
+<a href="#top" style="display:flex;align-items:baseline;gap:10px;color:#fff"><span class="logo" style="font-size:22px;font-weight:800;letter-spacing:.02em">TONE<span style="color:#D9B9A8">'</span>s Clinic</span><span class="hb srf" style="font-size:18px;font-style:italic;color:#D8CCD9">by Dr. Jay</span></a>
 <nav class="nav" style="display:flex;gap:30px;font-size:15px;font-weight:700" aria-label="メインメニュー"><a href="#specials" style="color:#fff">12月の特典</a><a href="#treatments" style="color:#fff">施術</a><a href="results-ja.html" style="color:#fff">症例</a><a href="doctor-ja.html" style="color:#fff">院長</a><a href="intl-ja.html" style="color:#fff">海外の方へ</a><a href="fees-ja.html" style="color:#fff">料金表</a></nav>
 <div style="display:flex;align-items:center;gap:10px">
-<div style="display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px;font-size:12px;font-weight:700" aria-label="言語"><a href="en.html" hreflang="en" lang="en" style="padding:7px 10px;color:#CFC6D3">EN</a><a href="index.html" hreflang="zh-Hant" lang="zh-Hant" style="padding:7px 10px;color:#CFC6D3">繁</a><a href="sc.html" hreflang="zh-Hans" lang="zh-Hans" style="padding:7px 10px;color:#CFC6D3">简</a><a href="ja.html" hreflang="ja" lang="ja" style="padding:7px 10px;border-radius:999px;background:#fff;color:#2B2238" aria-current=page>日</a><a href="id.html" hreflang="id" lang="id" style="padding:7px 10px;color:#CFC6D3">ID</a></div>
+<details class="lsel"><summary aria-label="言語"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>日本語<svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><div class="lm"><a href="en.html" hreflang="en" lang="en">English</a><a href="index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="sc.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="ja.html" hreflang="ja" lang="ja" aria-current=page>日本語</a><a href="ko.html" hreflang="ko" lang="ko">한국어</a><a href="id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details>
 <a href="#contact" class="btn hb" style="min-height:48px;padding:0 24px;font-size:14px;background:#F3E6DE;color:#2B2238">院長に相談 ✦</a>
 </div></div></div><nav class="mnav" aria-label="menu"><a href="#specials">12月の特典</a><a href="#treatments">施術</a><a href="results-ja.html">症例</a><a href="doctor-ja.html">院長</a><a href="intl-ja.html">海外の方へ</a><a href="fees-ja.html">料金表</a></nav></header>
 
@@ -273,139 +301,140 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 <div class="wrap">
 <div style="text-align:center;margin-bottom:36px"><span class="lab">✦ Before · After</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">本物の患者さん、<span class="glow">本物のバランス</span></h2></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px"><button type="button" data-filter="all" style="border:1px solid #2B2238;background:#2B2238;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">すべて · 13</button><button type="button" data-filter="fill" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">フィラーデザイン · 6</button><button type="button" data-filter="inj" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">注入治療 · 2</button><button type="button" data-filter="lift" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">リフティング · 3</button><button type="button" data-filter="body" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">顔以外 · 2</button></div>
-<div class="cgrid">
-<div class="glass ccard" data-cat="fill" style="border-radius:30px;padding:12px;">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="cgrid" data-size="8">
+<div class="ccard" data-cat="fill">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-b.jpg" alt="施術前 — 頬骨とフェイスライン" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-a.jpg" alt="施術後 — 頬骨とフェイスライン" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：頬骨とフェイスライン" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">フィラーデザイン</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">頬骨とフェイスライン</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">頬骨とフェイスラインを整え、組織を切除せずに顔をすっきり見せた症例。</span></div>
+<div class="ctx"><small>フィラーデザイン</small><b>頬骨とフェイスライン</b><span>頬骨とフェイスラインを整え、組織を切除せずに顔をすっきり見せた症例。</span></div>
 </div>
-<div class="glass ccard" data-cat="fill" style="border-radius:30px;padding:12px;">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="fill">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-1-b.jpg" alt="施術前 — 側頬とマリオネットライン" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-1-a.jpg" alt="施術後 — 側頬とマリオネットライン" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：側頬とマリオネットライン" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">フィラーデザイン</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">側頬とマリオネットライン</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">しわに直接注入せず、より高い位置で支えを再建した症例。</span></div>
+<div class="ctx"><small>フィラーデザイン</small><b>側頬とマリオネットライン</b><span>しわに直接注入せず、より高い位置で支えを再建した症例。</span></div>
 </div>
-<div class="glass ccard" data-cat="fill" style="border-radius:30px;padding:12px;">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="fill">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-1-b.jpg" alt="施術前 — こめかみ・唇・側頬" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-1-a.jpg" alt="施術後 — こめかみ・唇・側頬" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：こめかみ・唇・側頬" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">フィラーデザイン</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">こめかみ・唇・側頬</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">3部位を同時に、全体のバランスを見て治療。</span></div>
+<div class="ctx"><small>フィラーデザイン</small><b>こめかみ・唇・側頬</b><span>3部位を同時に、全体のバランスを見て治療。</span></div>
 </div>
-<div class="glass ccard" data-cat="fill" style="border-radius:30px;padding:12px;">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="fill">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d04-1-b.jpg" alt="施術前 — こめかみと側頬" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d04-1-a.jpg" alt="施術後 — こめかみと側頬" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：こめかみと側頬" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">フィラーデザイン</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">こめかみと側頬</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">顔の上部を疲れて見せるこめかみのくぼみを改善し、眉尻も支えた症例。</span></div>
+<div class="ctx"><small>フィラーデザイン</small><b>こめかみと側頬</b><span>顔の上部を疲れて見せるこめかみのくぼみを改善し、眉尻も支えた症例。</span></div>
 </div>
-<div class="glass ccard" data-cat="fill" style="border-radius:30px;padding:12px;">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="fill">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-1-b.jpg" alt="施術前 — ポイント支点フィラー" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-1-a.jpg" alt="施術後 — ポイント支点フィラー" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：ポイント支点フィラー" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">フィラーデザイン</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">ポイント支点フィラー</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">1つの支点に半本以下、最小限の介入で輪郭を調整。</span></div>
+<div class="ctx"><small>フィラーデザイン</small><b>ポイント支点フィラー</b><span>1つの支点に半本以下、最小限の介入で輪郭を調整。</span></div>
 </div>
-<div class="glass ccard" data-cat="fill" style="border-radius:30px;padding:12px;">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="fill">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-1-b.jpg" alt="施術前 — 側頬・Hyalowave" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-1-a.jpg" alt="施術後 — 側頬・Hyalowave" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：側頬・Hyalowave" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">フィラーデザイン</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">側頬・Hyalowave</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">皮膚が薄いため、同じ支点に柔らかいジェルを選択。</span></div>
+<div class="ctx"><small>フィラーデザイン</small><b>側頬・Hyalowave</b><span>皮膚が薄いため、同じ支点に柔らかいジェルを選択。</span></div>
 </div>
-<div class="glass ccard" data-cat="lift" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="lift">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-1-b.jpg" alt="施術前 — ウルセラ プライム＋輪郭フィラー" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-1-a.jpg" alt="施術後 — ウルセラ プライム＋輪郭フィラー" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：ウルセラ プライム＋輪郭フィラー" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">リフティング</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">ウルセラ プライム＋輪郭フィラー</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">エネルギーでたるみを引き締め、フィラーで不足した構造を補った症例。</span></div>
+<div class="ctx"><small>リフティング</small><b>ウルセラ プライム＋輪郭フィラー</b><span>エネルギーでたるみを引き締め、フィラーで不足した構造を補った症例。</span></div>
 </div>
-<div class="glass ccard" data-cat="lift" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="lift">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-1-b.jpg" alt="施術前 — オンダ リフティング" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-1-a.jpg" alt="施術後 — オンダ リフティング" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：オンダ リフティング" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">リフティング</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">オンダ リフティング</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">深い脂肪層にマイクロ波エネルギーを用いた症例。</span></div>
+<div class="ctx"><small>リフティング</small><b>オンダ リフティング</b><span>深い脂肪層にマイクロ波エネルギーを用いた症例。</span></div>
 </div>
-<div class="glass ccard" data-cat="lift" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="lift">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-1-b.jpg" alt="施術前 — チタニウムリフティング" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-1-a.jpg" alt="施術後 — チタニウムリフティング" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：チタニウムリフティング" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">リフティング</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">チタニウムリフティング</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">3つの波長を同時に使い、当日の跡よりも徐々の変化を重視。</span></div>
+<div class="ctx"><small>リフティング</small><b>チタニウムリフティング</b><span>3つの波長を同時に使い、当日の跡よりも徐々の変化を重視。</span></div>
 </div>
-<div class="glass ccard" data-cat="inj" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="inj">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-1-b.jpg" alt="施術前 — リジュラン ヒーラー" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-1-a.jpg" alt="施術後 — リジュラン ヒーラー" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：リジュラン ヒーラー" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">注入治療</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">リジュラン ヒーラー</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">ポリヌクレオチドで肌質・小じわ・薄い目の下の皮膚を改善。</span></div>
+<div class="ctx"><small>注入治療</small><b>リジュラン ヒーラー</b><span>ポリヌクレオチドで肌質・小じわ・薄い目の下の皮膚を改善。</span></div>
 </div>
-<div class="glass ccard" data-cat="inj" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="inj">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-1-b.jpg" alt="施術前 — 唇ヒアルロン酸" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-1-a.jpg" alt="施術後 — 唇ヒアルロン酸" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：唇ヒアルロン酸" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">注入治療</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">唇ヒアルロン酸</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">ボリュームより先に唇のラインを、唇の輪郭を重視。</span></div>
+<div class="ctx"><small>注入治療</small><b>唇ヒアルロン酸</b><span>ボリュームより先に唇のラインを、唇の輪郭を重視。</span></div>
 </div>
-<div class="glass ccard" data-cat="body" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="body">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b01-1-b.jpg" alt="施術前 — 耳たぶフィラー" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b01-1-a.jpg" alt="施術後 — 耳たぶフィラー" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：耳たぶフィラー" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">顔以外</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">耳たぶフィラー</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">薄く折れた耳たぶを再建し、イヤリングを支えられるように。</span></div>
+<div class="ctx"><small>顔以外</small><b>耳たぶフィラー</b><span>薄く折れた耳たぶを再建し、イヤリングを支えられるように。</span></div>
 </div>
-<div class="glass ccard" data-cat="body" data-more="1" style="border-radius:30px;padding:12px;display:none">
-<div style="position:relative;aspect-ratio:9/8;border-radius:22px;overflow:hidden;background:#EFE7E4;touch-action:pan-y">
+<div class="ccard" data-cat="body">
+<div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-1-b.jpg" alt="施術前 — 手の甲・ラディエッセ" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-1-a.jpg" alt="施術後 — 手の甲・ラディエッセ" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;left:14px">BEFORE</span><span style="position:absolute;top:14px;background:rgba(43,34,56,.78);color:#fff;font-size:10px;font-weight:800;letter-spacing:.16em;padding:6px 10px;border-radius:999px;pointer-events:none;right:14px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:3px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)">‹ ›</span></span>
+<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
 <input type="range" min="0" max="100" value="50" aria-label="ドラッグして施術前後を比較：手の甲・ラディエッセ" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div style="padding:14px 10px 8px"><span style="font-size:11px;font-weight:800;color:#7A6478">顔以外</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">手の甲・ラディエッセ</span><span style="display:block;font-size:12.5px;line-height:1.6;color:#6A5E75;margin-top:4px">年齢が出やすい手の甲の腱や血管の目立ちを改善。</span></div>
+<div class="ctx"><small>顔以外</small><b>手の甲・ラディエッセ</b><span>年齢が出やすい手の甲の腱や血管の目立ちを改善。</span></div>
 </div>
 </div>
-<div style="text-align:center;margin-top:28px"><button type="button" id="caseMore" class="btn obtn" style="cursor:pointer;font-family:inherit">症例をもっと見る</button> <a href="results-ja.html" class="btn" style="background:#2B2238;color:#fff">38組の症例をすべて見る →</a></div>
+<nav class="pager" aria-label="pages"></nav>
+<div style="text-align:center;margin-top:22px"><a href="results-ja.html" class="btn" style="background:#2B2238;color:#fff">38組の症例をすべて見る →</a></div>
 <p style="margin:22px 0 0;text-align:center;font-size:12px;color:#6A5E75">中央のハンドルをドラッグして施術前後を比較できます。同じ照明・同じ距離で撮影し、加工はしていません。効果には個人差があります。すべての写真は患者さまの書面同意を得て掲載しています。</p>
 </div></section>
 
@@ -485,7 +514,7 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 <div class="glass" style="border-radius:36px;padding:14px;display:flex;flex-direction:column;gap:18px">
 <div style="position:relative">
 <div style="position:absolute;z-index:2;right:12px;top:12px;display:flex;gap:4px;padding:4px;border-radius:999px;background:#fff;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)"><button type="button" data-tab="google" style="border:0;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:800;cursor:pointer;font-family:inherit;background:#2B2238;color:#fff">Google</button><button type="button" data-tab="naver" style="border:0;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:800;cursor:pointer;font-family:inherit;background:transparent;color:#5B4A6B">Naver</button></div>
-<div data-map="google"><div style="border-radius:26px;overflow:hidden;aspect-ratio:562/424"><img loading="lazy" decoding="async" width="562" height="424" src="img/map.jpg" alt="TONE's Clinic 江南店 Google マップ" style="width:100%;height:100%;object-fit:cover;display:block"></div></div>
+<div data-map="google"><div style="border-radius:26px;overflow:hidden;aspect-ratio:562/424"><iframe src="https://maps.google.com/maps?q=%ED%86%A4%EC%A6%88%EC%9D%98%EC%9B%90%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EA%B0%95%EB%82%A8%EB%8C%80%EB%A1%9C%20403&hl=ja&z=17&output=embed" title="TONE's Clinic 江南店 Google マップ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen style="border:0;width:100%;height:100%;display:block"></iframe></div></div>
 <div data-map="naver" style="display:none"><div style="border-radius:26px;overflow:hidden;aspect-ratio:562/424;background:linear-gradient(160deg,#E8F7EE,#F4FBF7);display:flex;flex-direction:column;justify-content:center;gap:14px;padding:34px;box-sizing:border-box">
 <span style="width:52px;height:52px;border-radius:14px;background:#00843B;color:#fff;font-size:26px;font-weight:900;display:flex;align-items:center;justify-content:center">N</span>
 <span style="font-size:22px;font-weight:900">톤즈의원 강남역점</span>
@@ -516,7 +545,7 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 
 <footer style="position:relative;padding:20px 0 30px">
 <div class="wrap">
-<div aria-hidden="true" class="big glow" style="font-size:180px;font-weight:900;line-height:1;letter-spacing:.02em;opacity:.85">TONE'S</div>
+<div aria-hidden="true" class="big glow" style="font-size:180px;font-weight:900;line-height:1;letter-spacing:.01em;opacity:.85;font-size:clamp(52px,11vw,150px)!important;white-space:nowrap">TONE's Clinic</div>
 <div style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:#6A5E75"><span>© 2026 TONE's Clinic 江南店・院長 ヤン・ジェヨン</span><span><a href="fees-ja.html" style="color:#6A5E75">料金表</a></span></div>
 </div></footer>
 </div>
@@ -526,17 +555,23 @@ a{color:#2B2238;text-decoration:none}a:hover{color:#7E6E8C}
 [].forEach.call(document.querySelectorAll('input[type=range]'),function(inp){var box=inp.parentNode;
 var clip=box.querySelector('div[style*="clip-path"]'),line=box.querySelector('span[style*="translateX(-50%)"]');
 inp.addEventListener('input',function(){var v=inp.value;clip.style.clipPath='inset(0 0 0 '+v+'%)';line.style.left=v+'%';});});
-var cards=[].slice.call(document.querySelectorAll('.ccard')),moreBtn=document.getElementById('caseMore'),cur='all';
-function show(all){cards.forEach(function(c){var m=(cur==='all'||c.getAttribute('data-cat')===cur);c.style.display=(m&&(all||cur!=='all'||!c.hasAttribute('data-more')))?'':'none';});
-if(moreBtn)moreBtn.style.display=(!all&&cur==='all')?'':'none';}
-if(moreBtn)moreBtn.addEventListener('click',function(){show(true);});
+var grid=document.querySelector('.cgrid');
+if(grid){var cards=[].slice.call(grid.querySelectorAll('.ccard')),pager=document.querySelector('.pager'),size=+(grid.getAttribute('data-size')||8),cur='all',page=0;
+function render(scroll){var list=cards.filter(function(c){return cur==='all'||c.getAttribute('data-cat')===cur;});var pages=Math.max(1,Math.ceil(list.length/size));if(page>=pages)page=pages-1;
+cards.forEach(function(c){c.style.display='none';});list.slice(page*size,page*size+size).forEach(function(c){c.style.display='';});
+if(!pager)return;pager.innerHTML='';if(pages<2)return;
+function btn(label,p,dis,cur_){var b=document.createElement('button');b.type='button';b.textContent=label;if(dis)b.disabled=true;if(cur_)b.setAttribute('aria-current','page');b.addEventListener('click',function(){page=p;render(true);});pager.appendChild(b);}
+btn('‹',page-1,page===0);for(var i=0;i<pages;i++)btn(String(i+1),i,false,i===page);btn('›',page+1,page===pages-1);
+if(scroll){var y=grid.getBoundingClientRect().top+window.pageYOffset-140;window.scrollTo({top:y,behavior:'smooth'});}}
 var fb=[].slice.call(document.querySelectorAll('[data-filter]'));
-fb.forEach(function(b){b.addEventListener('click',function(){cur=b.getAttribute('data-filter');
-fb.forEach(function(x){var on=x===b;x.style.background=on?'#2B2238':'rgba(255,255,255,.8)';x.style.color=on?'#fff':'#5B4A6B';x.style.borderColor=on?'#2B2238':'#fff';});show(false);});});
+fb.forEach(function(b){b.addEventListener('click',function(){cur=b.getAttribute('data-filter');page=0;
+fb.forEach(function(x){var on=x===b;x.style.background=on?'#2B2238':'rgba(255,255,255,.8)';x.style.color=on?'#fff':'#5B4A6B';x.style.borderColor=on?'#2B2238':'#fff';});render(false);});});
+render(false);}
 var tb=[].slice.call(document.querySelectorAll('[data-tab]'));
 tb.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-tab');
 tb.forEach(function(x){var on=x===b;x.style.background=on?(k==='naver'?'#00843B':'#2B2238'):'transparent';x.style.color=on?'#fff':'#5B4A6B';});
 [].forEach.call(document.querySelectorAll('[data-map]'),function(m){m.style.display=m.getAttribute('data-map')===k?'block':'none';});});});
+document.addEventListener('click',function(e){[].forEach.call(document.querySelectorAll('details.lsel[open]'),function(d){if(!d.contains(e.target))d.removeAttribute('open');});});
 document.documentElement.style.scrollBehavior='smooth';})();
 </script>
 </body>
