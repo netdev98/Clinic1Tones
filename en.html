@@ -75,14 +75,28 @@ header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
 @media(max-width:760px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .ccard{background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:22px;padding:8px;box-shadow:0 20px 40px -30px rgba(90,70,90,.35)}
 .cimg{position:relative;aspect-ratio:9/8;border-radius:16px;overflow:hidden;background:#EFE7E4;touch-action:pan-y}
-.hdl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
-.ctx{padding:10px 6px 4px}.ctx small{display:block;font-size:10.5px;font-weight:800;color:#7A6478}.ctx b{display:block;font-size:14.5px;font-weight:800;margin-top:3px;line-height:1.35}
+.hdl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.ctx{padding:11px 6px 4px}.ctx b{display:block;font-size:14.5px;font-weight:800;line-height:1.35}
 .ctx span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.55;color:#6A5E75;margin-top:4px}
 @media(max-width:760px){.ctx span{display:none}.ctx b{font-size:13px}.ccard{border-radius:18px;padding:6px}.cimg{border-radius:13px}}
 .pager{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:24px;flex-wrap:wrap}
 .pager button{min-width:40px;height:40px;padding:0 12px;border-radius:999px;border:1px solid #E2DCE3;background:#fff;color:#2B2238;font:800 14px inherit;font-family:inherit;cursor:pointer}
 .pager button[aria-current]{background:#2B2238;border-color:#2B2238;color:#fff}.pager button:disabled{opacity:.35;cursor:default}
 #visit [data-map] iframe{min-height:300px}
+.cshade{position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(to top,rgba(30,22,40,.55),rgba(30,22,40,0));pointer-events:none}
+.ccat{position:absolute;top:10px;left:10px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#2B2238;font-size:10.5px;font-weight:800;letter-spacing:.02em;pointer-events:none;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctag{position:absolute;bottom:10px;padding:4px 10px;border-radius:999px;background:rgba(43,34,56,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-family:'Instrument Serif',serif;font-style:italic;font-size:14px;letter-spacing:.02em;pointer-events:none;border:1px solid rgba(255,255,255,.25)}
+.ctag-a{background:rgba(255,255,255,.88);color:#2B2238;border-color:#fff}
+@media(max-width:760px){.ccat{font-size:9.5px;padding:4px 8px;top:7px;left:7px}.ctag{font-size:12px;padding:3px 8px;bottom:7px}.ctag:first-of-type{left:7px!important}.ctag-a{right:7px!important}}
+a.gbtn:hover,a.gbtn:focus{color:#fff;filter:brightness(1.08)}a.btn[style*="color:#fff"]:hover{color:#fff!important;filter:brightness(1.12)}a.obtn:hover{color:#2B2238;background:#F4EFF2}
+.txc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:34px;align-items:center;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:34px;padding:16px;box-shadow:0 30px 60px -40px rgba(90,70,90,.35);color:#2B2238}
+.txc+.txc{margin-top:18px}.txc img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block}.txc:nth-child(even){grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.txc:nth-child(even) .txi{order:2}
+.txc .txt2{padding:10px 18px 10px 0}.txc:nth-child(even) .txt2{padding:10px 0 10px 18px}.txc small{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#7A6478}.txc h3{font-size:34px;font-weight:900;margin:8px 0 0}
+.txc p{font-size:15.5px;line-height:1.85;color:#5B4A6B;margin:12px 0 0}.txf{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.txf span{padding:7px 13px;border-radius:999px;background:#F4EFF2;font-size:12.5px;font-weight:700;color:#5B4A6B}
+.txc .go{display:inline-block;margin-top:18px;font-weight:800;font-size:14px;color:#2B2238}.txc:hover .go{color:#7E6E8C}
+.chg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}.chg div{background:rgba(255,255,255,.78);border-radius:22px;padding:20px 22px}.chg b{display:block;font-size:16px;color:#2B2238;line-height:1.5}.chg span{display:block;margin-top:8px;font-size:13.5px;font-weight:700;color:#8E7470}
+@media(max-width:900px){.txc,.txc:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}.txc:nth-child(even) .txi{order:0}.txc .txt2,.txc:nth-child(even) .txt2{padding:4px 8px 12px}.txc h3{font-size:26px}.chg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.chg{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -95,11 +109,11 @@ header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
 <div class="wrap">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;padding:0 10px 0 28px;border-radius:999px;background:#2B2238;color:#fff;box-shadow:0 24px 50px -24px rgba(43,34,56,.65)">
 <a href="#top" style="display:flex;align-items:baseline;gap:10px;color:#fff"><span class="logo" style="font-size:22px;font-weight:800;letter-spacing:.02em">TONE<span style="color:#D9B9A8">'</span>s Clinic</span><span class="hb srf" style="font-size:18px;font-style:italic;color:#D8CCD9">by Dr. Jay</span></a>
-<nav class="nav" style="display:flex;gap:30px;font-size:15px;font-weight:700" aria-label="Main menu"><a href="#specials" style="color:#fff">December offers</a><a href="#treatments" style="color:#fff">Treatments</a><a href="results-en.html" style="color:#fff">Results</a><a href="doctor-en.html" style="color:#fff">Doctor</a><a href="intl-en.html" style="color:#fff">International</a><a href="fees-en.html" style="color:#fff">Prices</a></nav>
+<nav class="nav" style="display:flex;gap:30px;font-size:15px;font-weight:700" aria-label="Main menu"><a href="#specials" style="color:#fff">December offers</a><a href="treatments-en.html" style="color:#fff">Treatments</a><a href="results-en.html" style="color:#fff">Results</a><a href="doctor-en.html" style="color:#fff">Doctor</a><a href="intl-en.html" style="color:#fff">International</a><a href="fees-en.html" style="color:#fff">Prices</a></nav>
 <div style="display:flex;align-items:center;gap:10px">
 <details class="lsel"><summary aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>EN<svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><div class="lm"><a href="en.html" hreflang="en" lang="en" aria-current=page>English</a><a href="index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="sc.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="ko.html" hreflang="ko" lang="ko">한국어</a><a href="id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details>
 <a href="#contact" class="btn hb" style="min-height:48px;padding:0 24px;font-size:14px;background:#F3E6DE;color:#2B2238">Consult ✦</a>
-</div></div></div><nav class="mnav" aria-label="menu"><a href="#specials">December offers</a><a href="#treatments">Treatments</a><a href="results-en.html">Results</a><a href="doctor-en.html">Doctor</a><a href="intl-en.html">International</a><a href="fees-en.html">Prices</a></nav></header>
+</div></div></div><nav class="mnav" aria-label="menu"><a href="#specials">December offers</a><a href="treatments-en.html">Treatments</a><a href="results-en.html">Results</a><a href="doctor-en.html">Doctor</a><a href="intl-en.html">International</a><a href="fees-en.html">Prices</a></nav></header>
 
 <!-- HERO -->
 <section id="top" style="position:relative;margin-top:-92px;padding-top:92px">
@@ -294,6 +308,7 @@ header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
 <a href="t-metacell-en.html" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#EFE5E2,#E7E3EB);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="bubble" aria-hidden="true" style="width:110px;height:110px;right:-20px;top:-20px"></span><span class="lab" style="font-size:10px">04 · Exosome</span><span><span style="display:block;font-size:24px;font-weight:900">Metacell Exosome</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">From your own plasma, activated and returned in the same visit.</span></span></a>
 <a href="t-skin-en.html" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#F1E8DE,#EFE5E2);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="bubble" aria-hidden="true" style="width:80px;height:80px;right:20px;bottom:-24px"></span><span class="lab" style="font-size:10px">05 · Skin &amp; Laser</span><span><span style="display:block;font-size:24px;font-weight:900">Skin & laser</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">Tone, texture and hair removal, timed around your Seoul trip.</span></span></a>
 </div>
+<div style="text-align:center;margin-top:30px"><a href="treatments-en.html" class="btn" style="background:#2B2238;color:#fff">See all treatments →</a></div>
 </div></section>
 
 <!-- CASES -->
@@ -306,131 +321,157 @@ header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-b.jpg" alt="Before — Cheekbone &amp; jawline" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-a.jpg" alt="After — Cheekbone &amp; jawline" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Filler design</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Cheekbone &amp; jawline" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Filler design</small><b>Cheekbone &amp; jawline</b><span>Cheekbone and jawline refined so the face looks narrower, with no tissue removed.</span></div>
+<div class="ctx"><b>Cheekbone &amp; jawline</b><span>Cheekbone and jawline refined so the face looks narrower, with no tissue removed.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-1-b.jpg" alt="Before — Side cheek &amp; marionette lines" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-1-a.jpg" alt="After — Side cheek &amp; marionette lines" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Filler design</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Side cheek &amp; marionette lines" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Filler design</small><b>Side cheek &amp; marionette lines</b><span>Support rebuilt above the fold instead of injecting the marionette line directly.</span></div>
+<div class="ctx"><b>Side cheek &amp; marionette lines</b><span>Support rebuilt above the fold instead of injecting the marionette line directly.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-1-b.jpg" alt="Before — Temples, lips &amp; side cheek" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-1-a.jpg" alt="After — Temples, lips &amp; side cheek" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Filler design</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Temples, lips &amp; side cheek" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Filler design</small><b>Temples, lips &amp; side cheek</b><span>Three areas in one session, balanced against each other.</span></div>
+<div class="ctx"><b>Temples, lips &amp; side cheek</b><span>Three areas in one session, balanced against each other.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d04-1-b.jpg" alt="Before — Temples &amp; side cheek" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d04-1-a.jpg" alt="After — Temples &amp; side cheek" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Filler design</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Temples &amp; side cheek" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Filler design</small><b>Temples &amp; side cheek</b><span>Temple hollows that tire the upper face softened, with support for the brow tail.</span></div>
+<div class="ctx"><b>Temples &amp; side cheek</b><span>Temple hollows that tire the upper face softened, with support for the brow tail.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-1-b.jpg" alt="Before — Single support-point filler" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-1-a.jpg" alt="After — Single support-point filler" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Filler design</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Single support-point filler" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Filler design</small><b>Single support-point filler</b><span>Under half a syringe per point — minimal intervention for contour.</span></div>
+<div class="ctx"><b>Single support-point filler</b><span>Under half a syringe per point — minimal intervention for contour.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-1-b.jpg" alt="Before — Side cheek · Hyalowave" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-1-a.jpg" alt="After — Side cheek · Hyalowave" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Filler design</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Side cheek · Hyalowave" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Filler design</small><b>Side cheek · Hyalowave</b><span>Thin skin, so a soft gel was chosen at the same support point.</span></div>
+<div class="ctx"><b>Side cheek · Hyalowave</b><span>Thin skin, so a soft gel was chosen at the same support point.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-1-b.jpg" alt="Before — Ulthera Prime + contour filler" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-1-a.jpg" alt="After — Ulthera Prime + contour filler" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Lifting</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Ulthera Prime + contour filler" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Lifting</small><b>Ulthera Prime + contour filler</b><span>Energy tightens loose tissue first, then filler replaces missing structure.</span></div>
+<div class="ctx"><b>Ulthera Prime + contour filler</b><span>Energy tightens loose tissue first, then filler replaces missing structure.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-1-b.jpg" alt="Before — Onda lifting" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-1-a.jpg" alt="After — Onda lifting" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Lifting</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Onda lifting" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Lifting</small><b>Onda lifting</b><span>Microwave energy targeting the deep fat layer.</span></div>
+<div class="ctx"><b>Onda lifting</b><span>Microwave energy targeting the deep fat layer.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-1-b.jpg" alt="Before — Titanium lifting" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-1-a.jpg" alt="After — Titanium lifting" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Lifting</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Titanium lifting" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Lifting</small><b>Titanium lifting</b><span>Three wavelengths at once, favouring gradual change over same-day signs.</span></div>
+<div class="ctx"><b>Titanium lifting</b><span>Three wavelengths at once, favouring gradual change over same-day signs.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-1-b.jpg" alt="Before — Rejuran Healer" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-1-a.jpg" alt="After — Rejuran Healer" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Injectables</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Rejuran Healer" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Injectables</small><b>Rejuran Healer</b><span>Polynucleotides for texture, fine lines and thin under-eye skin.</span></div>
+<div class="ctx"><b>Rejuran Healer</b><span>Polynucleotides for texture, fine lines and thin under-eye skin.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-1-b.jpg" alt="Before — Lip filler" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-1-a.jpg" alt="After — Lip filler" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Injectables</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Lip filler" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Injectables</small><b>Lip filler</b><span>Lip line before volume, focused on the border.</span></div>
+<div class="ctx"><b>Lip filler</b><span>Lip line before volume, focused on the border.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b01-1-b.jpg" alt="Before — Earlobe filler" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b01-1-a.jpg" alt="After — Earlobe filler" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Beyond the face</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Earlobe filler" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Beyond the face</small><b>Earlobe filler</b><span>Thin, folded earlobes rebuilt so earrings sit forward.</span></div>
+<div class="ctx"><b>Earlobe filler</b><span>Thin, folded earlobes rebuilt so earrings sit forward.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-1-b.jpg" alt="Before — Hands · Radiesse" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-1-a.jpg" alt="After — Hands · Radiesse" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">Beyond the face</span>
+<span class="ctag" style="left:10px">Before</span><span class="ctag ctag-a" style="right:10px">After</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: Hands · Radiesse" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>Beyond the face</small><b>Hands · Radiesse</b><span>Softens tendons and veins on the back of the hands that show age.</span></div>
+<div class="ctx"><b>Hands · Radiesse</b><span>Softens tendons and veins on the back of the hands that show age.</span></div>
 </div>
 </div>
 <nav class="pager" aria-label="pages"></nav>

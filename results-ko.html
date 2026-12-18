@@ -70,14 +70,28 @@ header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
 @media(max-width:760px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .ccard{background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:22px;padding:8px;box-shadow:0 20px 40px -30px rgba(90,70,90,.35)}
 .cimg{position:relative;aspect-ratio:9/8;border-radius:16px;overflow:hidden;background:#EFE7E4;touch-action:pan-y}
-.hdl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
-.ctx{padding:10px 6px 4px}.ctx small{display:block;font-size:10.5px;font-weight:800;color:#7A6478}.ctx b{display:block;font-size:14.5px;font-weight:800;margin-top:3px;line-height:1.35}
+.hdl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:#2B2238;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.ctx{padding:11px 6px 4px}.ctx b{display:block;font-size:14.5px;font-weight:800;line-height:1.35}
 .ctx span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.55;color:#6A5E75;margin-top:4px}
 @media(max-width:760px){.ctx span{display:none}.ctx b{font-size:13px}.ccard{border-radius:18px;padding:6px}.cimg{border-radius:13px}}
 .pager{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:24px;flex-wrap:wrap}
 .pager button{min-width:40px;height:40px;padding:0 12px;border-radius:999px;border:1px solid #E2DCE3;background:#fff;color:#2B2238;font:800 14px inherit;font-family:inherit;cursor:pointer}
 .pager button[aria-current]{background:#2B2238;border-color:#2B2238;color:#fff}.pager button:disabled{opacity:.35;cursor:default}
 #visit [data-map] iframe{min-height:300px}
+.cshade{position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(to top,rgba(30,22,40,.55),rgba(30,22,40,0));pointer-events:none}
+.ccat{position:absolute;top:10px;left:10px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#2B2238;font-size:10.5px;font-weight:800;letter-spacing:.02em;pointer-events:none;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctag{position:absolute;bottom:10px;padding:4px 10px;border-radius:999px;background:rgba(43,34,56,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-family:'Instrument Serif',serif;font-style:italic;font-size:14px;letter-spacing:.02em;pointer-events:none;border:1px solid rgba(255,255,255,.25)}
+.ctag-a{background:rgba(255,255,255,.88);color:#2B2238;border-color:#fff}
+@media(max-width:760px){.ccat{font-size:9.5px;padding:4px 8px;top:7px;left:7px}.ctag{font-size:12px;padding:3px 8px;bottom:7px}.ctag:first-of-type{left:7px!important}.ctag-a{right:7px!important}}
+a.gbtn:hover,a.gbtn:focus{color:#fff;filter:brightness(1.08)}a.btn[style*="color:#fff"]:hover{color:#fff!important;filter:brightness(1.12)}a.obtn:hover{color:#2B2238;background:#F4EFF2}
+.txc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:34px;align-items:center;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:34px;padding:16px;box-shadow:0 30px 60px -40px rgba(90,70,90,.35);color:#2B2238}
+.txc+.txc{margin-top:18px}.txc img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block}.txc:nth-child(even){grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.txc:nth-child(even) .txi{order:2}
+.txc .txt2{padding:10px 18px 10px 0}.txc:nth-child(even) .txt2{padding:10px 0 10px 18px}.txc small{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#7A6478}.txc h3{font-size:34px;font-weight:900;margin:8px 0 0}
+.txc p{font-size:15.5px;line-height:1.85;color:#5B4A6B;margin:12px 0 0}.txf{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.txf span{padding:7px 13px;border-radius:999px;background:#F4EFF2;font-size:12.5px;font-weight:700;color:#5B4A6B}
+.txc .go{display:inline-block;margin-top:18px;font-weight:800;font-size:14px;color:#2B2238}.txc:hover .go{color:#7E6E8C}
+.chg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}.chg div{background:rgba(255,255,255,.78);border-radius:22px;padding:20px 22px}.chg b{display:block;font-size:16px;color:#2B2238;line-height:1.5}.chg span{display:block;margin-top:8px;font-size:13.5px;font-weight:700;color:#8E7470}
+@media(max-width:900px){.txc,.txc:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}.txc:nth-child(even) .txi{order:0}.txc .txt2,.txc:nth-child(even) .txt2{padding:4px 8px 12px}.txc h3{font-size:26px}.chg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.chg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
 .sp{padding:70px 0 40px}.sp .wrap{position:relative}.sp h1{font-size:60px;font-weight:900;line-height:1.12;margin:14px 0 0}
@@ -113,392 +127,468 @@ header a[href$="#top"]>.srf,header a[href$="top"] .srf{white-space:nowrap}
 <div class="wrap">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;padding:0 10px 0 28px;border-radius:999px;background:#2B2238;color:#fff;box-shadow:0 24px 50px -24px rgba(43,34,56,.65)">
 <a href="ko.html#top" style="display:flex;align-items:baseline;gap:10px;color:#fff"><span class="logo" style="font-size:22px;font-weight:800;letter-spacing:.02em">TONE<span style="color:#D9B9A8">'</span>s Clinic</span><span class="hb srf" style="font-size:18px;font-style:italic;color:#D8CCD9">by Dr. Jay</span></a>
-<nav class="nav" style="display:flex;gap:30px;font-size:15px;font-weight:700" aria-label="메인 메뉴"><a href="ko.html#specials" style="color:#fff">12월 이벤트</a><a href="ko.html#treatments" style="color:#fff">시술</a><a href="results-ko.html" style="color:#fff">전후 사례</a><a href="doctor-ko.html" style="color:#fff">원장</a><a href="intl-ko.html" style="color:#fff">해외 환자</a><a href="fees-ko.html" style="color:#fff">비용 안내</a></nav>
+<nav class="nav" style="display:flex;gap:30px;font-size:15px;font-weight:700" aria-label="메인 메뉴"><a href="ko.html#specials" style="color:#fff">12월 이벤트</a><a href="treatments-ko.html" style="color:#fff">시술</a><a href="results-ko.html" style="color:#fff">전후 사례</a><a href="doctor-ko.html" style="color:#fff">원장</a><a href="intl-ko.html" style="color:#fff">해외 환자</a><a href="fees-ko.html" style="color:#fff">비용 안내</a></nav>
 <div style="display:flex;align-items:center;gap:10px">
 <details class="lsel"><summary aria-label="언어"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>한국어<svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></summary><div class="lm"><a href="results-en.html" hreflang="en" lang="en">English</a><a href="results.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="results-sc.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="results-ja.html" hreflang="ja" lang="ja">日本語</a><a href="results-ko.html" hreflang="ko" lang="ko" aria-current=page>한국어</a><a href="results-id.html" hreflang="id" lang="id">Bahasa Indonesia</a></div></details>
 <a href="ko.html#contact" class="btn hb" style="min-height:48px;padding:0 24px;font-size:14px;background:#F3E6DE;color:#2B2238">원장 상담 ✦</a>
-</div></div></div><nav class="mnav" aria-label="menu"><a href="ko.html#specials">12월 이벤트</a><a href="ko.html#treatments">시술</a><a href="results-ko.html">전후 사례</a><a href="doctor-ko.html">원장</a><a href="intl-ko.html">해외 환자</a><a href="fees-ko.html">비용 안내</a></nav></header>
+</div></div></div><nav class="mnav" aria-label="menu"><a href="ko.html#specials">12월 이벤트</a><a href="treatments-ko.html">시술</a><a href="results-ko.html">전후 사례</a><a href="doctor-ko.html">원장</a><a href="intl-ko.html">해외 환자</a><a href="fees-ko.html">비용 안내</a></nav></header>
 
 <main id="main">
 <section class="sp"><div class="wrap"><span class="lab">✦ Before · After</span><h1 class="h2">전후 사례</h1><p style="font-size:17px;line-height:1.9;color:#5B4A6B;margin:18px 0 0;max-width:720px">같은 조명·렌즈·거리·메이크업 조건에서 비교합니다. 손잡이를 드래그해 전후를 비교하세요.</p><p style="margin:10px 0 0;font-size:13px;font-weight:700;color:#7A6478">14가지 시술 · 38개 비교</p><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px"><button type="button" data-filter="all" style="border:1px solid #2B2238;background:#2B2238;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">전체 · 38</button><button type="button" data-filter="fill" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">필러 디자인 · 17</button><button type="button" data-filter="inj" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">주사 시술 · 8</button><button type="button" data-filter="lift" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">리프팅 · 7</button><button type="button" data-filter="body" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">얼굴 외 · 6</button></div><div class="cgrid" data-size="12" style="margin-top:30px"><div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-b.jpg" alt="시술 전 — 광대·턱선 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-a.jpg" alt="시술 후 — 광대·턱선 · 1/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 광대·턱선 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>광대·턱선 · 1/3</b><span>조직 제거 없이 광대와 턱선을 정리해 얼굴이 더 갸름해 보이게.</span></div>
+<div class="ctx"><b>광대·턱선 · 1/3</b><span>조직 제거 없이 광대와 턱선을 정리해 얼굴이 더 갸름해 보이게.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-2-b.jpg" alt="시술 전 — 광대·턱선 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-2-a.jpg" alt="시술 후 — 광대·턱선 · 2/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 광대·턱선 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>광대·턱선 · 2/3</b><span>조직 제거 없이 광대와 턱선을 정리해 얼굴이 더 갸름해 보이게.</span></div>
+<div class="ctx"><b>광대·턱선 · 2/3</b><span>조직 제거 없이 광대와 턱선을 정리해 얼굴이 더 갸름해 보이게.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-3-b.jpg" alt="시술 전 — 광대·턱선 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-3-a.jpg" alt="시술 후 — 광대·턱선 · 3/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 광대·턱선 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>광대·턱선 · 3/3</b><span>조직 제거 없이 광대와 턱선을 정리해 얼굴이 더 갸름해 보이게.</span></div>
+<div class="ctx"><b>광대·턱선 · 3/3</b><span>조직 제거 없이 광대와 턱선을 정리해 얼굴이 더 갸름해 보이게.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-1-b.jpg" alt="시술 전 — 옆볼·마리오네트 라인 · 1/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-1-a.jpg" alt="시술 후 — 옆볼·마리오네트 라인 · 1/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼·마리오네트 라인 · 1/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼·마리오네트 라인 · 1/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
+<div class="ctx"><b>옆볼·마리오네트 라인 · 1/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-2-b.jpg" alt="시술 전 — 옆볼·마리오네트 라인 · 2/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-2-a.jpg" alt="시술 후 — 옆볼·마리오네트 라인 · 2/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼·마리오네트 라인 · 2/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼·마리오네트 라인 · 2/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
+<div class="ctx"><b>옆볼·마리오네트 라인 · 2/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-3-b.jpg" alt="시술 전 — 옆볼·마리오네트 라인 · 3/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-3-a.jpg" alt="시술 후 — 옆볼·마리오네트 라인 · 3/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼·마리오네트 라인 · 3/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼·마리오네트 라인 · 3/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
+<div class="ctx"><b>옆볼·마리오네트 라인 · 3/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-4-b.jpg" alt="시술 전 — 옆볼·마리오네트 라인 · 4/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-4-a.jpg" alt="시술 후 — 옆볼·마리오네트 라인 · 4/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼·마리오네트 라인 · 4/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼·마리오네트 라인 · 4/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
+<div class="ctx"><b>옆볼·마리오네트 라인 · 4/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-5-b.jpg" alt="시술 전 — 옆볼·마리오네트 라인 · 5/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d02-5-a.jpg" alt="시술 후 — 옆볼·마리오네트 라인 · 5/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼·마리오네트 라인 · 5/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼·마리오네트 라인 · 5/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
+<div class="ctx"><b>옆볼·마리오네트 라인 · 5/5</b><span>주름에 직접 넣지 않고 더 높은 곳에서 지지를 다시 세운 사례.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-1-b.jpg" alt="시술 전 — 관자놀이·입술·옆볼 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-1-a.jpg" alt="시술 후 — 관자놀이·입술·옆볼 · 1/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 관자놀이·입술·옆볼 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>관자놀이·입술·옆볼 · 1/3</b><span>세 부위를 한 번에, 전체 균형을 보며.</span></div>
+<div class="ctx"><b>관자놀이·입술·옆볼 · 1/3</b><span>세 부위를 한 번에, 전체 균형을 보며.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-2-b.jpg" alt="시술 전 — 관자놀이·입술·옆볼 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-2-a.jpg" alt="시술 후 — 관자놀이·입술·옆볼 · 2/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 관자놀이·입술·옆볼 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>관자놀이·입술·옆볼 · 2/3</b><span>세 부위를 한 번에, 전체 균형을 보며.</span></div>
+<div class="ctx"><b>관자놀이·입술·옆볼 · 2/3</b><span>세 부위를 한 번에, 전체 균형을 보며.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-3-b.jpg" alt="시술 전 — 관자놀이·입술·옆볼 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d03-3-a.jpg" alt="시술 후 — 관자놀이·입술·옆볼 · 3/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 관자놀이·입술·옆볼 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>관자놀이·입술·옆볼 · 3/3</b><span>세 부위를 한 번에, 전체 균형을 보며.</span></div>
+<div class="ctx"><b>관자놀이·입술·옆볼 · 3/3</b><span>세 부위를 한 번에, 전체 균형을 보며.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d04-1-b.jpg" alt="시술 전 — 관자놀이·옆볼" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d04-1-a.jpg" alt="시술 후 — 관자놀이·옆볼" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 관자놀이·옆볼" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>관자놀이·옆볼</b><span>윗얼굴을 피곤해 보이게 하는 관자놀이 꺼짐을 개선하고 눈썹 꼬리를 지지.</span></div>
+<div class="ctx"><b>관자놀이·옆볼</b><span>윗얼굴을 피곤해 보이게 하는 관자놀이 꺼짐을 개선하고 눈썹 꼬리를 지지.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-1-b.jpg" alt="시술 전 — 포인트 지지점 필러 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-1-a.jpg" alt="시술 후 — 포인트 지지점 필러 · 1/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 포인트 지지점 필러 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>포인트 지지점 필러 · 1/2</b><span>지지점 하나에 반 시린지 이하, 최소한의 개입으로 윤곽 조정.</span></div>
+<div class="ctx"><b>포인트 지지점 필러 · 1/2</b><span>지지점 하나에 반 시린지 이하, 최소한의 개입으로 윤곽 조정.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-2-b.jpg" alt="시술 전 — 포인트 지지점 필러 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d05-2-a.jpg" alt="시술 후 — 포인트 지지점 필러 · 2/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 포인트 지지점 필러 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>포인트 지지점 필러 · 2/2</b><span>지지점 하나에 반 시린지 이하, 최소한의 개입으로 윤곽 조정.</span></div>
+<div class="ctx"><b>포인트 지지점 필러 · 2/2</b><span>지지점 하나에 반 시린지 이하, 최소한의 개입으로 윤곽 조정.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-1-b.jpg" alt="시술 전 — 옆볼 · 히알로웨이브 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-1-a.jpg" alt="시술 후 — 옆볼 · 히알로웨이브 · 1/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼 · 히알로웨이브 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼 · 히알로웨이브 · 1/3</b><span>피부가 얇아 같은 지지점에 부드러운 젤을 선택.</span></div>
+<div class="ctx"><b>옆볼 · 히알로웨이브 · 1/3</b><span>피부가 얇아 같은 지지점에 부드러운 젤을 선택.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-2-b.jpg" alt="시술 전 — 옆볼 · 히알로웨이브 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-2-a.jpg" alt="시술 후 — 옆볼 · 히알로웨이브 · 2/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼 · 히알로웨이브 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼 · 히알로웨이브 · 2/3</b><span>피부가 얇아 같은 지지점에 부드러운 젤을 선택.</span></div>
+<div class="ctx"><b>옆볼 · 히알로웨이브 · 2/3</b><span>피부가 얇아 같은 지지점에 부드러운 젤을 선택.</span></div>
 </div>
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-3-b.jpg" alt="시술 전 — 옆볼 · 히알로웨이브 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-d06-3-a.jpg" alt="시술 후 — 옆볼 · 히알로웨이브 · 3/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">필러 디자인</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 옆볼 · 히알로웨이브 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>필러 디자인</small><b>옆볼 · 히알로웨이브 · 3/3</b><span>피부가 얇아 같은 지지점에 부드러운 젤을 선택.</span></div>
+<div class="ctx"><b>옆볼 · 히알로웨이브 · 3/3</b><span>피부가 얇아 같은 지지점에 부드러운 젤을 선택.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-1-b.jpg" alt="시술 전 — 울쎄라 프라임 + 윤곽 필러 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-1-a.jpg" alt="시술 후 — 울쎄라 프라임 + 윤곽 필러 · 1/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 울쎄라 프라임 + 윤곽 필러 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>울쎄라 프라임 + 윤곽 필러 · 1/3</b><span>에너지로 처진 조직을 먼저 당기고 필러로 부족한 구조를 보충.</span></div>
+<div class="ctx"><b>울쎄라 프라임 + 윤곽 필러 · 1/3</b><span>에너지로 처진 조직을 먼저 당기고 필러로 부족한 구조를 보충.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-2-b.jpg" alt="시술 전 — 울쎄라 프라임 + 윤곽 필러 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-2-a.jpg" alt="시술 후 — 울쎄라 프라임 + 윤곽 필러 · 2/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 울쎄라 프라임 + 윤곽 필러 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>울쎄라 프라임 + 윤곽 필러 · 2/3</b><span>에너지로 처진 조직을 먼저 당기고 필러로 부족한 구조를 보충.</span></div>
+<div class="ctx"><b>울쎄라 프라임 + 윤곽 필러 · 2/3</b><span>에너지로 처진 조직을 먼저 당기고 필러로 부족한 구조를 보충.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-3-b.jpg" alt="시술 전 — 울쎄라 프라임 + 윤곽 필러 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l01-3-a.jpg" alt="시술 후 — 울쎄라 프라임 + 윤곽 필러 · 3/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 울쎄라 프라임 + 윤곽 필러 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>울쎄라 프라임 + 윤곽 필러 · 3/3</b><span>에너지로 처진 조직을 먼저 당기고 필러로 부족한 구조를 보충.</span></div>
+<div class="ctx"><b>울쎄라 프라임 + 윤곽 필러 · 3/3</b><span>에너지로 처진 조직을 먼저 당기고 필러로 부족한 구조를 보충.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-1-b.jpg" alt="시술 전 — 온다 리프팅 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-1-a.jpg" alt="시술 후 — 온다 리프팅 · 1/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 온다 리프팅 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>온다 리프팅 · 1/2</b><span>깊은 지방층에 마이크로파 에너지를 사용한 사례.</span></div>
+<div class="ctx"><b>온다 리프팅 · 1/2</b><span>깊은 지방층에 마이크로파 에너지를 사용한 사례.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-2-b.jpg" alt="시술 전 — 온다 리프팅 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l02-2-a.jpg" alt="시술 후 — 온다 리프팅 · 2/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 온다 리프팅 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>온다 리프팅 · 2/2</b><span>깊은 지방층에 마이크로파 에너지를 사용한 사례.</span></div>
+<div class="ctx"><b>온다 리프팅 · 2/2</b><span>깊은 지방층에 마이크로파 에너지를 사용한 사례.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-1-b.jpg" alt="시술 전 — 티타늄 리프팅 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-1-a.jpg" alt="시술 후 — 티타늄 리프팅 · 1/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 티타늄 리프팅 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>티타늄 리프팅 · 1/2</b><span>세 파장을 동시에, 당일 흔적보다 서서히 변화.</span></div>
+<div class="ctx"><b>티타늄 리프팅 · 1/2</b><span>세 파장을 동시에, 당일 흔적보다 서서히 변화.</span></div>
 </div>
 <div class="ccard" data-cat="lift">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-2-b.jpg" alt="시술 전 — 티타늄 리프팅 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-l03-2-a.jpg" alt="시술 후 — 티타늄 리프팅 · 2/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">리프팅</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 티타늄 리프팅 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>리프팅</small><b>티타늄 리프팅 · 2/2</b><span>세 파장을 동시에, 당일 흔적보다 서서히 변화.</span></div>
+<div class="ctx"><b>티타늄 리프팅 · 2/2</b><span>세 파장을 동시에, 당일 흔적보다 서서히 변화.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-1-b.jpg" alt="시술 전 — 리쥬란 힐러 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-1-a.jpg" alt="시술 후 — 리쥬란 힐러 · 1/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 리쥬란 힐러 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>리쥬란 힐러 · 1/3</b><span>폴리뉴클레오타이드로 피부결·잔주름·얇은 눈밑 피부 개선.</span></div>
+<div class="ctx"><b>리쥬란 힐러 · 1/3</b><span>폴리뉴클레오타이드로 피부결·잔주름·얇은 눈밑 피부 개선.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-2-b.jpg" alt="시술 전 — 리쥬란 힐러 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-2-a.jpg" alt="시술 후 — 리쥬란 힐러 · 2/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 리쥬란 힐러 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>리쥬란 힐러 · 2/3</b><span>폴리뉴클레오타이드로 피부결·잔주름·얇은 눈밑 피부 개선.</span></div>
+<div class="ctx"><b>리쥬란 힐러 · 2/3</b><span>폴리뉴클레오타이드로 피부결·잔주름·얇은 눈밑 피부 개선.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-3-b.jpg" alt="시술 전 — 리쥬란 힐러 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s01-3-a.jpg" alt="시술 후 — 리쥬란 힐러 · 3/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 리쥬란 힐러 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>리쥬란 힐러 · 3/3</b><span>폴리뉴클레오타이드로 피부결·잔주름·얇은 눈밑 피부 개선.</span></div>
+<div class="ctx"><b>리쥬란 힐러 · 3/3</b><span>폴리뉴클레오타이드로 피부결·잔주름·얇은 눈밑 피부 개선.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-1-b.jpg" alt="시술 전 — 입술 필러 · 1/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-1-a.jpg" alt="시술 후 — 입술 필러 · 1/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 입술 필러 · 1/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>입술 필러 · 1/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
+<div class="ctx"><b>입술 필러 · 1/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-2-b.jpg" alt="시술 전 — 입술 필러 · 2/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-2-a.jpg" alt="시술 후 — 입술 필러 · 2/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 입술 필러 · 2/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>입술 필러 · 2/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
+<div class="ctx"><b>입술 필러 · 2/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-3-b.jpg" alt="시술 전 — 입술 필러 · 3/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-3-a.jpg" alt="시술 후 — 입술 필러 · 3/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 입술 필러 · 3/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>입술 필러 · 3/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
+<div class="ctx"><b>입술 필러 · 3/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-4-b.jpg" alt="시술 전 — 입술 필러 · 4/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-4-a.jpg" alt="시술 후 — 입술 필러 · 4/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 입술 필러 · 4/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>입술 필러 · 4/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
+<div class="ctx"><b>입술 필러 · 4/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
 </div>
 <div class="ccard" data-cat="inj">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-5-b.jpg" alt="시술 전 — 입술 필러 · 5/5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-s02-5-a.jpg" alt="시술 후 — 입술 필러 · 5/5" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">주사 시술</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 입술 필러 · 5/5" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>주사 시술</small><b>입술 필러 · 5/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
+<div class="ctx"><b>입술 필러 · 5/5</b><span>볼륨보다 입술 라인을 먼저, 입술 경계에 집중.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b01-1-b.jpg" alt="시술 전 — 귓볼 필러" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b01-1-a.jpg" alt="시술 후 — 귓볼 필러" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">얼굴 외</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 귓볼 필러" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>얼굴 외</small><b>귓볼 필러</b><span>얇고 접힌 귓볼을 재건해 귀걸이가 바로 서도록.</span></div>
+<div class="ctx"><b>귓볼 필러</b><span>얇고 접힌 귓볼을 재건해 귀걸이가 바로 서도록.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b02-1-b.jpg" alt="시술 전 — 골반 꺼짐 필러 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b02-1-a.jpg" alt="시술 후 — 골반 꺼짐 필러 · 1/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">얼굴 외</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 골반 꺼짐 필러 · 1/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>얼굴 외</small><b>골반 꺼짐 필러 · 1/3</b><span>깊은 층에서 옆 꺼짐을 채워 곡선이 자연스럽게 이어지도록.</span></div>
+<div class="ctx"><b>골반 꺼짐 필러 · 1/3</b><span>깊은 층에서 옆 꺼짐을 채워 곡선이 자연스럽게 이어지도록.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b02-2-b.jpg" alt="시술 전 — 골반 꺼짐 필러 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b02-2-a.jpg" alt="시술 후 — 골반 꺼짐 필러 · 2/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">얼굴 외</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 골반 꺼짐 필러 · 2/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>얼굴 외</small><b>골반 꺼짐 필러 · 2/3</b><span>깊은 층에서 옆 꺼짐을 채워 곡선이 자연스럽게 이어지도록.</span></div>
+<div class="ctx"><b>골반 꺼짐 필러 · 2/3</b><span>깊은 층에서 옆 꺼짐을 채워 곡선이 자연스럽게 이어지도록.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b02-3-b.jpg" alt="시술 전 — 골반 꺼짐 필러 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b02-3-a.jpg" alt="시술 후 — 골반 꺼짐 필러 · 3/3" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">얼굴 외</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 골반 꺼짐 필러 · 3/3" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>얼굴 외</small><b>골반 꺼짐 필러 · 3/3</b><span>깊은 층에서 옆 꺼짐을 채워 곡선이 자연스럽게 이어지도록.</span></div>
+<div class="ctx"><b>골반 꺼짐 필러 · 3/3</b><span>깊은 층에서 옆 꺼짐을 채워 곡선이 자연스럽게 이어지도록.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-1-b.jpg" alt="시술 전 — 손등 · 래디어스 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-1-a.jpg" alt="시술 후 — 손등 · 래디어스 · 1/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">얼굴 외</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 손등 · 래디어스 · 1/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>얼굴 외</small><b>손등 · 래디어스 · 1/2</b><span>나이가 드러나는 손등 힘줄과 혈관을 부드럽게.</span></div>
+<div class="ctx"><b>손등 · 래디어스 · 1/2</b><span>나이가 드러나는 손등 힘줄과 혈관을 부드럽게.</span></div>
 </div>
 <div class="ccard" data-cat="body">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-2-b.jpg" alt="시술 전 — 손등 · 래디어스 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
 <div style="position:absolute;inset:0;clip-path:inset(0 0 0 50%);pointer-events:none"><img loading="lazy" decoding="async" width="675" height="600" src="img/c-b03-2-a.jpg" alt="시술 후 — 손등 · 래디어스 · 2/2" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none"></div>
-<span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;left:10px">BEFORE</span><span style="position:absolute;top:10px;background:rgba(43,34,56,.78);color:#fff;font-size:9px;font-weight:800;letter-spacing:.14em;padding:4px 8px;border-radius:999px;pointer-events:none;right:10px">AFTER</span>
-<span style="position:absolute;top:0;bottom:0;width:2px;background:#fff;pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl">‹ ›</span></span>
+<span class="cshade" aria-hidden="true"></span>
+<span class="ccat">얼굴 외</span>
+<span class="ctag" style="left:10px">시술 전</span><span class="ctag ctag-a" style="right:10px">시술 후</span>
+<span style="position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.95);pointer-events:none;transform:translateX(-50%);left:50%"><span class="hdl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
 <input type="range" min="0" max="100" value="50" aria-label="드래그해서 전후 비교: 손등 · 래디어스 · 2/2" style="position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize">
 </div>
-<div class="ctx"><small>얼굴 외</small><b>손등 · 래디어스 · 2/2</b><span>나이가 드러나는 손등 힘줄과 혈관을 부드럽게.</span></div>
+<div class="ctx"><b>손등 · 래디어스 · 2/2</b><span>나이가 드러나는 손등 힘줄과 혈관을 부드럽게.</span></div>
 </div>
 </div><nav class="pager" aria-label="pages"></nav><p class="note" style="text-align:center">결과는 개인마다 다르며 같은 결과를 보장하지 않습니다. 모든 사진은 환자의 서면 동의를 받아 병원의 고정 조명·거리에서 촬영했으며 피부 보정이나 윤곽 수정을 하지 않았고, 요청 시 눈을 가렸습니다.</p></div></section><section class="blk"><div class="wrap"><span class="lab">✦ 사진 보는 법</span><h2 class="h2">조명은 전후 비교를 바꿉니다</h2><div class="cg" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="c"><small>01</small><b>같은 조명</b><p>매번 광원의 위치와 세기를 고정합니다.</p></div><div class="c"><small>02</small><b>같은 머리 위치</b><p>고개만 숙여도 턱선이 달라 보여 같은 자세를 반복합니다.</p></div><div class="c"><small>03</small><b>같은 스타일링</b><p>옷·메이크업·헤어를 동일하게 유지합니다.</p></div><div class="c"><small>04</small><b>당일 사진은 쓰지 않음</b><p>필러는 2주 후, 장비는 3개월 후 촬영합니다.</p></div></div></div></section><section class="blk"><div class="wrap"><div class="cta"><div><h2 class="h2">상담은 원장이 직접 합니다.</h2><p>정면·45도·측면 사진 3장을 보내주세요. 양재영 원장이 직접 보고 24시간 내 계획을 작성해 드립니다.</p></div><div style="display:flex;gap:12px;flex-wrap:wrap"><a href="ko.html#contact" class="btn" style="background:#fff;color:#2B2238">사진으로 상담하기 →</a><a href="fees-ko.html" class="btn" style="border:1px solid rgba(255,255,255,.4);color:#fff">비용 안내 보기 →</a></div></div></div></section>
 </main>
