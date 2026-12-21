@@ -105,6 +105,15 @@ img[data-p]{object-position:50% 22%}
 .tximg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .txfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,244,.85) 0%,rgba(250,246,244,.1) 34%,rgba(250,246,244,.15) 55%,rgba(250,246,244,.94) 100%)}
 .txfade~span{position:relative}
+/* calmer look */
+.bubble,.orb{display:none!important}
+#top .glass.float2{display:none!important}
+#top h1.h1{font-size:clamp(38px,4.1vw,58px)!important;line-height:1.16!important}
+.h2{font-size:clamp(32px,3.3vw,48px)!important;line-height:1.18!important}
+section[aria-label]:not(.sec)[style*="rotate"]{transform:none!important;margin:0!important;background:transparent!important;border-top:1px solid #E7DEE2;border-bottom:1px solid #E7DEE2}
+section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:12.5px!important;letter-spacing:.2em!important;text-transform:uppercase;color:#7A6478;padding:16px 0!important}
+.glass{box-shadow:0 18px 40px -30px rgba(90,70,90,.28),inset 0 1px 0 #fff!important}
+@media(max-width:560px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.gal>div{margin-top:0!important;border-width:4px!important}#top h1.h1{font-size:34px!important}.h2{font-size:29px!important}}
 @media(max-width:760px){section.sec{padding-bottom:56px!important}section.sec:not([style*="padding:0"]){padding-top:56px!important}#top>.wrap{padding-bottom:40px!important}}
 </style>
 </head>
@@ -211,7 +220,7 @@ img[data-p]{object-position:50% 22%}
 <section id="specials" class="sec" style="position:relative;padding:96px 0">
 <div class="orb" aria-hidden="true" style="width:700px;height:700px;right:-240px;top:40px;background:radial-gradient(circle,rgba(240,224,220,.6),rgba(240,224,220,0) 65%)"></div>
 <div class="wrap" style="position:relative">
-<div style="text-align:center;margin-bottom:48px"><span class="lab">✦ December Secret Shop</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Khusus akhir tahun,<span class="glow">hingga 50% OFF</span></h2><p style="margin:14px auto 0;font-size:15px;color:#5B4A6B;max-width:560px">Perawatan pilihan Dr. Jay untuk Desember, 1–30 Des. Harga dalam Won Korea, belum termasuk PPN 10%.</p></div>
+<div style="text-align:center;margin-bottom:48px"><span class="lab">✦ December Secret Shop</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Khusus akhir tahun, <span class="glow">hingga 50% OFF</span></h2><p style="margin:14px auto 0;font-size:15px;color:#5B4A6B;max-width:560px">Perawatan pilihan Dr. Jay untuk Desember, 1–30 Des. Harga dalam Won Korea, belum termasuk PPN 10%.</p></div>
 <div class="split" style="display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:18px">
 <a href="#contact" style="position:relative;border-radius:36px;overflow:hidden;min-height:560px;display:flex;flex-direction:column;background:#2B2238;color:#fff;box-shadow:0 40px 70px -40px rgba(43,34,56,.7)">
 <span style="position:relative;flex:1;min-height:300px;display:block">
@@ -309,13 +318,13 @@ img[data-p]{object-position:50% 22%}
 <!-- TREATMENTS -->
 <section id="treatments" class="sec" style="padding:40px 0 120px">
 <div class="wrap">
-<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px"><div><span class="lab">✦ Treatments</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Lima perawatan,<span class="srf glow" style="font-style:italic;font-size:64px">satu dokter</span></h2></div><p style="margin:0;font-size:15px;color:#5B4A6B;max-width:380px">Setiap perawatan dilakukan langsung oleh Dr. Jay Yang, tidak diserahkan kepada asisten.</p></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px"><div><span class="lab">✦ Treatments</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Lima perawatan, <span class="srf glow" style="font-style:italic;font-size:64px">satu dokter</span></h2></div><p style="margin:0;font-size:15px;color:#5B4A6B;max-width:380px">Setiap perawatan dilakukan langsung oleh Dr. Jay Yang, tidak diserahkan kepada asisten.</p></div>
 <div class="g3" style="gap:18px">
 <a href="t-filler-id.html" style="position:relative;border-radius:36px;overflow:hidden;min-height:460px;grid-row:span 2;display:flex;align-items:flex-end;padding:26px;box-sizing:border-box"><img loading="lazy" decoding="async" width="900" height="672" src="img/rejuran.jpg" alt="" data-p="1" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="glass" style="position:relative;border-radius:24px;padding:20px;width:100%;box-sizing:border-box"><span class="lab" style="font-size:10px">01 · Filler Design</span><span style="display:block;font-size:26px;font-weight:900;margin-top:4px">Desain filler</span><span style="display:block;font-size:13px;line-height:1.7;color:#5B4A6B;margin-top:4px">Garis senyum, tear trough, dan kontur — diisi secukupnya, tanpa terlihat dilakukan.</span></span></a>
 <a href="t-lift-id.html" style="position:relative;border-radius:36px;overflow:hidden;min-height:220px;display:flex;align-items:flex-end;padding:22px;box-sizing:border-box"><img loading="lazy" decoding="async" width="1400" height="933" src="img/device.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="pill" style="position:relative;font-size:14px;color:#2B2238">02 · Lifting & pengencangan ↗</span></a>
 <a href="t-inject-id.html" style="position:relative;border-radius:36px;overflow:hidden;min-height:220px;display:flex;align-items:flex-end;padding:22px;box-sizing:border-box"><img loading="lazy" decoding="async" width="1400" height="933" src="img/serum.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="pill" style="position:relative;font-size:14px;color:#2B2238">03 · Skin booster & injeksi ↗</span></a>
 <a href="t-metacell-id.html" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#EFE5E2,#E7E3EB);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><img class="tximg" loading="lazy" decoding="async" src="img/metacell.jpg" alt="" width="900" height="672"><span class="txfade" aria-hidden="true"></span><span class="lab" style="font-size:10px">04 · Exosome</span><span><span style="display:block;font-size:24px;font-weight:900">Metacell Exosome</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">Diambil dari plasma Anda sendiri, diaktifkan dan disuntikkan kembali di sesi yang sama.</span></span></a>
-<a href="t-skin-id.html" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#F1E8DE,#EFE5E2);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><span class="bubble" aria-hidden="true" style="width:80px;height:80px;right:20px;bottom:-24px"></span><span class="lab" style="font-size:10px">05 · Skin &amp; Laser</span><span><span style="display:block;font-size:24px;font-weight:900">Kulit & laser</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">Warna kulit, tekstur, dan hair removal, disesuaikan dengan jadwal Anda di Seoul.</span></span></a>
+<a href="t-skin-id.html" style="position:relative;border-radius:36px;min-height:220px;padding:26px;box-sizing:border-box;background:linear-gradient(150deg,#F1E8DE,#EFE5E2);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden"><img class="tximg" loading="lazy" decoding="async" src="img/tx-skin.jpg" alt="" width="1400" height="1050"><span class="txfade" aria-hidden="true"></span><span class="lab" style="font-size:10px">05 · Skin &amp; Laser</span><span><span style="display:block;font-size:24px;font-weight:900">Kulit & laser</span><span style="display:block;font-size:13px;color:#5B4A6B;margin-top:4px">Warna kulit, tekstur, dan hair removal, disesuaikan dengan jadwal Anda di Seoul.</span></span></a>
 </div>
 <div style="text-align:center;margin-top:30px"><a href="treatments-id.html" class="btn" style="background:#2B2238;color:#fff">Lihat semua perawatan →</a></div>
 </div></section>
@@ -323,7 +332,7 @@ img[data-p]{object-position:50% 22%}
 <!-- CASES -->
 <section id="cases" class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F4F1F2,#F8F4F1)">
 <div class="wrap">
-<div style="text-align:center;margin-bottom:36px"><span class="lab">✦ Before · After</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Pasien nyata,<span class="glow">keseimbangan nyata</span></h2></div>
+<div style="text-align:center;margin-bottom:36px"><span class="lab">✦ Before · After</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Pasien nyata, <span class="glow">keseimbangan nyata</span></h2></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px"><button type="button" data-filter="all" style="border:1px solid #2B2238;background:#2B2238;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Semua · 13</button><button type="button" data-filter="fill" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Desain filler · 6</button><button type="button" data-filter="inj" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Injeksi · 2</button><button type="button" data-filter="lift" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Lifting · 3</button><button type="button" data-filter="body" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">Selain wajah · 2</button></div>
 <div class="cgrid" data-size="8">
 <div class="ccard" data-cat="fill">
@@ -517,8 +526,8 @@ img[data-p]{object-position:50% 22%}
 <!-- INSIDE -->
 <section class="sec" style="padding:0 0 96px">
 <div class="wrap">
-<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px"><div><span class="lab">✦ Inside TONE's</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Di atas Gangnam,<span class="glow">lantai sembilan yang tenang</span></h2></div><p style="margin:0;font-size:15px;color:#5B4A6B;max-width:380px">Ruang konsultasi dan perawatan pribadi, privasi terjaga dari ruang tunggu hingga perawatan.</p></div>
-<div class="g4" style="gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px"><div><span class="lab">✦ Inside TONE's</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">Di atas Gangnam, <span class="glow">lantai sembilan yang tenang</span></h2></div><p style="margin:0;font-size:15px;color:#5B4A6B;max-width:380px">Ruang konsultasi dan perawatan pribadi, privasi terjaga dari ruang tunggu hingga perawatan.</p></div>
+<div class="g4 gal" style="gap:18px">
 <div style="aspect-ratio:3/4;border-radius:999px 999px 30px 30px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px -36px rgba(90,70,90,.3)"><img loading="lazy" decoding="async" width="694" height="900" src="img/space-1.jpg" alt="Interior TONE's Clinic" style="width:100%;height:100%;object-fit:cover;display:block"></div>
 <div style="aspect-ratio:3/4;border-radius:30px;overflow:hidden;border:6px solid #fff;margin-top:44px;box-shadow:0 30px 60px -36px rgba(90,70,90,.3)"><img loading="lazy" decoding="async" width="694" height="900" src="img/space-4.jpg" alt="Interior TONE's Clinic" style="width:100%;height:100%;object-fit:cover;display:block"></div>
 <div style="aspect-ratio:3/4;border-radius:30px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px -36px rgba(90,70,90,.3)"><img loading="lazy" decoding="async" width="694" height="900" src="img/space-6.jpg" alt="Interior TONE's Clinic" style="width:100%;height:100%;object-fit:cover;display:block"></div>
@@ -529,7 +538,7 @@ img[data-p]{object-position:50% 22%}
 <!-- PROCESS -->
 <section class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
 <div class="wrap">
-<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ International Patients</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">Pertama kali ke Seoul?<span class="glow">Serahkan pada kami</span></h2></div>
+<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ International Patients</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">Pertama kali ke Seoul? <span class="glow">Serahkan pada kami</span></h2></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
 
 <div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><div style="font-size:18px;font-weight:800;margin-top:16px">Kirim pertanyaan</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">Hubungi kami lewat WhatsApp, Instagram, LINE, atau WeChat. Kami balas dalam 24 jam.</div></div>
@@ -574,7 +583,7 @@ img[data-p]{object-position:50% 22%}
 </div>
 <div style="padding:4px 18px 18px;display:flex;flex-direction:column;gap:10px">
 <span class="lab">✦ Visit · Lokasi</span>
-<h3 style="margin:0;font-size:30px;font-weight:900">Stasiun Gangnam Exit 10,<span class="glow">1 menit jalan kaki</span></h3>
+<h3 style="margin:0;font-size:30px;font-weight:900">Stasiun Gangnam Exit 10, <span class="glow">1 menit jalan kaki</span></h3>
 <p style="margin:0;font-size:15px;line-height:1.9;color:#5B4A6B">Lt. 9, 343 Tower (di atas Olive Young Town), 403 Gangnam-daero, Seocho-gu, Seoul<br>Sen–Jum 10.00–20.30 · Akhir pekan & hari libur 10.00–16.30</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:4px"><a href="https://www.google.com/maps/search/?api=1&query=TONE%27s+Clinic+Gangnam+Station+403+Gangnam-daero" target="_blank" rel="noopener" class="btn gbtn">Google Maps</a><a href="https://map.naver.com/p/search/%ED%86%A4%EC%A6%88%EC%9D%98%EC%9B%90%20%EA%B0%95%EB%82%A8%EC%97%AD%EC%A0%90" target="_blank" rel="noopener" class="btn" style="background:#00843B;color:#fff">Naver Map</a></div>
 </div>
