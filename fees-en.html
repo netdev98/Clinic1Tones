@@ -110,6 +110,14 @@ img[data-p]{object-position:50% 22%}
 .txfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,244,.85) 0%,rgba(250,246,244,.1) 34%,rgba(250,246,244,.15) 55%,rgba(250,246,244,.94) 100%)}
 .txfade~span{position:relative}
 /* calmer look */
+.xframe{position:absolute;top:24px;bottom:24px;left:50%;transform:translateX(-50%);aspect-ratio:4/5;max-width:calc(100% - 16px);border-radius:30px;overflow:hidden;border:8px solid #fff;box-shadow:0 40px 80px -40px rgba(90,70,90,.38)}
+.xframe>div[aria-hidden]{display:none}
+#top a.glass[href="#specials"]{display:none!important}
+.xorn{position:absolute;top:-30px;right:2%;width:min(220px,42%);z-index:3;pointer-events:none}
+.xholly{position:absolute;left:4%;bottom:0;width:min(120px,26%);z-index:3;pointer-events:none}
+.xspk{position:absolute;color:#C9A24A;font-size:20px;z-index:3;pointer-events:none}
+@media(max-width:760px){.xorn{top:-18px}}
+
 .bubble,.orb{display:none!important}
 #top .glass.float2{display:none!important}
 #top h1.h1{font-size:clamp(38px,4.1vw,58px)!important;line-height:1.16!important}
