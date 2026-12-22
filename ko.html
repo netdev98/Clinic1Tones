@@ -110,6 +110,19 @@ img[data-p]{object-position:50% 22%}
 .txfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,244,.85) 0%,rgba(250,246,244,.1) 34%,rgba(250,246,244,.15) 55%,rgba(250,246,244,.94) 100%)}
 .txfade~span{position:relative}
 /* calmer look */
+#contact{background:linear-gradient(160deg,#2B2238 0%,#463751 100%)!important;color:#fff!important;padding:44px 40px!important;gap:20px!important}
+#contact .lab{color:#D9B9A8!important}
+#contact p{color:#D8CFDE!important}
+#contact .g2>a{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:none!important;color:#fff!important;transition:background .2s}
+#contact .g2>a:hover{background:rgba(255,255,255,.13)!important}
+#contact .g2>a>span:last-child>span:last-child{color:#CFC6D3!important}
+#contact .g2>a:last-child{grid-column:1/-1}
+.cphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cph{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border-radius:18px;border:1px dashed rgba(243,230,222,.35);font-size:13px;color:#F3E6DE}
+.cwa{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F3E6DE;color:#2B2238!important;font-size:15px;font-weight:800}
+.cwa:hover{filter:brightness(1.04)}
+@media(max-width:560px){#contact{padding:30px 22px!important}}
+
 .hfee{flex:none;white-space:nowrap;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff!important;font-size:13px;font-weight:800}
 .hfee:hover{background:rgba(255,255,255,.12)}
 @media(min-width:1201px){.nav{align-items:center!important}.hfee{display:none}.nav a[href^="fees"]{padding:7px 13px;border:1px solid rgba(255,255,255,.4);border-radius:999px}}
@@ -540,7 +553,7 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <span class="lab">✦ Chief Director · 대표원장</span>
 <div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
 <div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰榮 代表院長</div>
-<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">첫 사진부터 사후 관리까지, 한 명의 의사가.</p>
+<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">첫 사진부터 사후 관리까지, 한 명의 의사가</p>
 <p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">을지대학교 의과대학 졸업, 2017년부터 진료. 필러·리프팅 디자인에 집중하며 톤즈의원 강남점 대표원장이자 갈더마·벨로테로 교육 강사입니다.</p>
 <div class="g2" style="gap:12px;margin-top:28px">
 <div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
@@ -623,6 +636,7 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <span class="lab" style="color:#6A5568">✦ Contact · 원장 상담</span>
 <h3 style="position:relative;margin:0;font-size:38px;font-weight:900;line-height:1.25">사진 3장을 보내주시면,<br>24시간 내 직접 답변</h3>
 <p style="margin:0;font-size:14px;line-height:1.8;color:#3E2F4D">정면·45도·측면 각 1장. 양재영 원장이 직접 답변드립니다. 상담은 무료입니다.</p>
+<div class="cphotos"><span class="cph"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" style="transform:none"><g fill="none" stroke="#F3E6DE" stroke-width="1.6" stroke-linecap="round"><path d="M20 6c-6 0-10 5-10 12 0 8 5 15 10 15s10-7 10-15c0-7-4-12-10-12z"/><path d="M16 18h.01M24 18h.01M18 26c1.3 1 2.7 1 4 0"/></g></svg><b>정면</b></span><span class="cph"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" style="transform:perspective(60px) rotateY(-22deg)"><g fill="none" stroke="#F3E6DE" stroke-width="1.6" stroke-linecap="round"><path d="M20 6c-6 0-10 5-10 12 0 8 5 15 10 15s10-7 10-15c0-7-4-12-10-12z"/><path d="M16 18h.01M24 18h.01M18 26c1.3 1 2.7 1 4 0"/></g></svg><b>45도</b></span><span class="cph"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" style="transform:perspective(60px) rotateY(-45deg)"><g fill="none" stroke="#F3E6DE" stroke-width="1.6" stroke-linecap="round"><path d="M20 6c-6 0-10 5-10 12 0 8 5 15 10 15s10-7 10-15c0-7-4-12-10-12z"/><path d="M16 18h.01M24 18h.01M18 26c1.3 1 2.7 1 4 0"/></g></svg><b>측면</b></span></div>
 <div class="g2" style="gap:10px;margin-top:6px">
 <a href="https://wa.me/821074102745" class="glass" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:12px;min-height:62px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.7)"><span aria-hidden="true" style="width:34px;height:34px;border-radius:10px;background:#25D366;display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/></svg></span><span><span style="display:block;font-size:14px;font-weight:800">WhatsApp</span><span style="display:block;font-size:11px;color:#5B4A6B;overflow-wrap:anywhere">+82 10-7410-2745</span></span></a>
 <a href="https://www.instagram.com/dr.jayzero/" class="glass" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:12px;min-height:62px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.7)"><span aria-hidden="true" style="width:34px;height:34px;border-radius:10px;background:linear-gradient(45deg,#F9CE34,#EE2A7B 50%,#6228D7);display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="1" fill="#fff"/></svg></span><span><span style="display:block;font-size:14px;font-weight:800">Instagram</span><span style="display:block;font-size:11px;color:#5B4A6B;overflow-wrap:anywhere">@dr.jayzero</span></span></a>
@@ -630,6 +644,7 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <a href="#contact" class="glass"  onclick="navigator.clipboard&&navigator.clipboard.writeText('drjayzero');this.querySelector('small')||0" style="display:flex;align-items:center;gap:12px;min-height:62px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.7)"><span aria-hidden="true" style="width:34px;height:34px;border-radius:10px;background:#07C160;display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M9.2 4C5.2 4 2 6.6 2 9.9c0 1.9 1.1 3.6 2.8 4.7l-.7 2.1 2.5-1.3c.8.2 1.7.4 2.6.4h.5a5.4 5.4 0 0 1-.2-1.5c0-3.2 3.1-5.8 6.9-5.8h.5C16.4 5.9 13.1 4 9.2 4z"/><path d="M22 14.4c0-2.7-2.7-4.9-6-4.9s-6 2.2-6 4.9 2.7 4.9 6 4.9c.7 0 1.4-.1 2-.3l2 1.1-.5-1.8c1.5-.9 2.5-2.3 2.5-3.9z"/></svg></span><span><span style="display:block;font-size:14px;font-weight:800">WeChat</span><span style="display:block;font-size:11px;color:#5B4A6B;overflow-wrap:anywhere">drjayzero</span></span></a>
 <a href="mailto:contact@drjayzero.com" class="glass"  style="display:flex;align-items:center;gap:12px;min-height:62px;padding:0 14px;border-radius:20px;background:rgba(255,255,255,.7)"><span aria-hidden="true" style="width:34px;height:34px;border-radius:10px;background:#2B2238;display:flex;align-items:center;justify-content:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><span style="display:block;font-size:14px;font-weight:800">이메일</span><span style="display:block;font-size:11px;color:#5B4A6B;overflow-wrap:anywhere">contact@drjayzero.com</span></span></a>
 </div>
+<a class="cwa" href="https://wa.me/821074102745" target="_blank" rel="noopener">WhatsApp으로 상담하기 →</a>
 </div>
 </div></section>
 
