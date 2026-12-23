@@ -98,6 +98,7 @@ a.gbtn:hover,a.gbtn:focus{color:#fff;filter:brightness(1.08)}a.btn[style*="color
 @media(max-width:900px){.txc,.txc:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}.txc:nth-child(even) .txi{order:0}.txc .txt2,.txc:nth-child(even) .txt2{padding:4px 8px 12px}.txc h3{font-size:26px}.chg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.chg{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&amp;display=swap" rel="stylesheet">
 <style>
 header a:has(>.logo-img){align-items:center!important;line-height:0}
 header a>.logo-img~.srf{display:none!important}
@@ -109,6 +110,29 @@ img[data-p]{object-position:50% 22%}
 .tximg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .txfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,244,.85) 0%,rgba(250,246,244,.1) 34%,rgba(250,246,244,.15) 55%,rgba(250,246,244,.94) 100%)}
 .txfade~span{position:relative}
+/* Dec 23 round */
+h1,h2,h3,.h2{text-wrap:balance}p{text-wrap:pretty}
+html[lang="en"] .glow,html[lang="id"] .glow{font-family:'Instrument Serif',serif!important;font-style:italic!important;font-weight:400!important;letter-spacing:0!important}
+html[lang="zh-Hans"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif TC','Noto Sans TC',serif!important;font-weight:700!important;letter-spacing:.02em}
+html[lang="zh-Hans"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif SC','Noto Sans SC',serif!important;font-weight:700!important;letter-spacing:.02em}
+html[lang="ko"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif KR',serif!important;font-weight:700!important;letter-spacing:-.01em}
+header .lsel summary,header a.btn.hb,.hfee{height:44px!important;min-height:44px!important;padding:0 18px!important;align-items:center;font-size:13px!important;box-sizing:border-box;border-radius:999px}
+header .lsel summary{display:inline-flex!important}.hfee{display:inline-flex}
+@media(min-width:1201px){.hfee{display:none!important}}
+@media(max-width:420px){header .lsel summary,.hfee{padding:0 11px!important;font-size:12px!important;height:38px!important;min-height:38px!important}}
+.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important;max-width:1040px;margin-left:auto;margin-right:auto}
+@media(max-width:700px){.cgrid{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}.ctx span{display:-webkit-box!important}.ctx b{font-size:15px!important}}
+.ctx b{font-size:17px}.ctx span{font-size:13px}.ccard{padding:10px!important}
+#concerns .g3>a{overflow:hidden;padding-top:0!important}
+.cimgx{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 6px;height:120px;object-fit:cover}
+.djw{margin-top:56px}.djg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.djg figure{margin:0}.djg img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
+.djg figcaption{font-size:13px;font-weight:700;color:#5B4A6B;margin-top:10px}
+@media(max-width:760px){.djg{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.djg figure{scroll-snap-align:start}}
+.phase{display:inline-block;margin:14px 0 0;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.ph0{background:#F1ECF1;color:#6F6380}.ph1{background:#F3E6DE;color:#8E5F4E}.ph2{background:#E6EEE7;color:#4E6B55}
+.tl{position:relative}
+@media(min-width:1100px){.tl::before{content:"";position:absolute;left:4%;right:4%;top:48px;height:2px;background:linear-gradient(90deg,#D8CCD8,#E7CFC2,#CFDDD1);z-index:0}.tl>div{position:relative;z-index:1}}
 /* calmer look */
 #contact{background:linear-gradient(160deg,#2B2238 0%,#463751 100%)!important;color:#fff!important;padding:44px 40px!important;gap:20px!important}
 #contact .lab{color:#D9B9A8!important}
@@ -226,33 +250,60 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <span>填充设计</span><span aria-hidden="true">✦</span><span>ULTHERAPY PRIME</span><span aria-hidden="true">✦</span><span>水光 GLASS SKIN</span><span aria-hidden="true">✦</span><span>SCULPTRA</span><span aria-hidden="true">✦</span><span>REJURAN HEALER</span><span aria-hidden="true">✦</span><span>外泌体</span><span aria-hidden="true">✦</span><span>PICO LASER</span><span aria-hidden="true">✦</span><span>钛提升</span><span aria-hidden="true">✦</span><span>填充设计</span><span aria-hidden="true">✦</span><span>ULTHERAPY PRIME</span>
 </div></section>
 
+<!-- DOCTOR -->
+<section id="doctor" class="sec" style="position:relative;padding:130px 0">
+<div class="orb" aria-hidden="true" style="width:760px;height:760px;left:-260px;top:0;background:radial-gradient(circle,rgba(228,222,234,.7),rgba(228,222,234,0) 65%)"></div>
+<div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center">
+<div style="position:relative">
+<div style="aspect-ratio:4/5;border-radius:999px 999px 40px 40px;overflow:hidden;border:10px solid rgba(255,255,255,.8);box-shadow:0 50px 90px -40px rgba(90,70,90,.3);background:linear-gradient(160deg,#EFE7E4,#E8E4EB)"><img loading="lazy" decoding="async" width="768" height="960" src="img/dr-jay.jpg" alt="梁宰荣院长" style="width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block"></div>
+<div class="float2" style="position:absolute;right:-34px;top:64px;border-radius:22px;padding:16px 22px;background:#2B2238;color:#fff;box-shadow:0 24px 44px -20px rgba(43,34,56,.6)"><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.2em;color:#D8CCD9">SINCE</span><span style="display:block;font-size:34px;font-weight:900;line-height:1.1">2017</span><span style="display:block;font-size:12px;color:#D8CCD9">年起执业</span></div>
+<div style="position:absolute;left:-30px;bottom:40px;border-radius:22px;padding:16px 22px;background:#fff;border:1px solid #EAE3E6;box-shadow:0 24px 44px -20px rgba(43,34,56,.45);display:flex;align-items:center;gap:14px"><span style="font-size:36px;font-weight:900;line-height:1;color:#2B2238">4.9</span><span><span style="display:block;color:#B08A6E;font-size:15px;letter-spacing:2px">★★★★★</span><span style="display:block;font-size:12px;font-weight:700;color:#2B2238">411 则 Google 评价</span></span></div>
+</div>
+<div>
+<span class="lab">✦ Chief Director · 代表院长</span>
+<div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
+<div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰荣 代表院长</div>
+<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">一位医师，从第一张照片到术后追踪</p>
+<p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">乙支大学医学院毕业，2017年开始执业。专注填充与拉提设计，目前担任 TONE's Clinic 江南店代表院长，同时是 Galderma 与 Belotero 的教学讲师。</p>
+<div class="g2" style="gap:12px;margin-top:28px">
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Key Doctor</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Sculptra 舒颜萃</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Faculty</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Galderma G.PLAN</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Trainer</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Belotero 培训讲师</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px;grid-column:1/-1"><span class="lab" style="font-size:10px">大师</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Thermage FLX Master</span></div>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a href="https://www.instagram.com/dr.jayzero/" target="_blank" rel="noopener" class="btn gbtn">Instagram @dr.jayzero</a><a href="#contact" class="btn obtn">预约院长咨询</a></div>
+</div>
+</div><div class="wrap djw"><span class="lab">✦ 诊间日常</span><div class="djg"><figure><img loading="lazy" decoding="async" src="img/dj-consult.jpg" alt="诊间日常 — 一对一咨询" width="760" height="570"><figcaption>一对一咨询</figcaption></figure><figure><img loading="lazy" decoding="async" src="img/dj-device.jpg" alt="诊间日常 — 亲自说明治疗方案" width="760" height="570"><figcaption>亲自说明治疗方案</figcaption></figure><figure><img loading="lazy" decoding="async" src="img/dj-desk.jpg" alt="诊间日常 — 在他的诊间" width="760" height="570"><figcaption>在他的诊间</figcaption></figure></div></div>
+</section>
+
 <!-- CONCERNS -->
 <section id="concerns" class="sec" style="position:relative;padding:110px 0 30px">
 <div class="wrap">
 <div class="split" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start">
 <div style="position:sticky;top:120px"><span class="lab">✦ Start Here</span><h2 class="h2" style="margin:14px 0 16px;font-size:52px;font-weight:900;line-height:1.15">你最在意的是<br><span class="glow">哪一个部位？</span></h2><p style="margin:0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:420px">不知道该做什么疗程很正常。先选出你的困扰，我们会告诉你常见的方案，咨询时再由院长依你的脸型调整。</p><a href="#contact" class="btn gbtn" style="margin-top:24px">传照片给院长评估 →</a></div>
 <div class="g3" style="gap:14px">
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/rejuran.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">01</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">法令纹</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Nasolabial folds</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">推荐：填充设计 · Sculptra</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-brow.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">02</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">泪沟与黑眼圈</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Under-eye hollows</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">推荐：泪沟填充 · Rejuran</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-profile.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">03</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">下颚线松弛</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Jawline & sagging</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">推荐：Ultherapy · Onda</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-skin.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">04</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">毛孔与痘疤</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Pores & acne scars</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">推荐：Pico · Potenza</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/metacell.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">05</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">暗沉与肤色不均</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Dull, uneven tone</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">推荐：皮秒 · 水光注射</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-silk.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">06</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">细纹与表情纹</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Fine lines</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">推荐：肉毒 · Restylane</span></a>
@@ -377,7 +428,7 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <div class="wrap">
 <div style="text-align:center;margin-bottom:36px"><span class="lab">✦ Before · After</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">真实患者，<span class="glow">真实平衡</span></h2></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px"><button type="button" data-filter="all" style="border:1px solid #2B2238;background:#2B2238;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">全部 · 13</button><button type="button" data-filter="fill" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">填充设计 · 6</button><button type="button" data-filter="inj" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">注射疗程 · 2</button><button type="button" data-filter="lift" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">拉提紧致 · 3</button><button type="button" data-filter="body" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">脸部以外 · 2</button></div>
-<div class="cgrid" data-size="8">
+<div class="cgrid" data-size="4">
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-b.jpg" alt="术前 — 颧骨与下颚线" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
@@ -540,32 +591,6 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <p style="margin:22px 0 0;text-align:center;font-size:12px;color:#6A5E75">拖曳中间的把手即可比较术前术后。同样光线、同样距离拍摄，未经修图。效果因人而异，所有照片皆经患者书面同意后发布。</p>
 </div></section>
 
-<!-- DOCTOR -->
-<section id="doctor" class="sec" style="position:relative;padding:130px 0">
-<div class="orb" aria-hidden="true" style="width:760px;height:760px;left:-260px;top:0;background:radial-gradient(circle,rgba(228,222,234,.7),rgba(228,222,234,0) 65%)"></div>
-<div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center">
-<div style="position:relative">
-<div style="aspect-ratio:4/5;border-radius:999px 999px 40px 40px;overflow:hidden;border:10px solid rgba(255,255,255,.8);box-shadow:0 50px 90px -40px rgba(90,70,90,.3);background:linear-gradient(160deg,#EFE7E4,#E8E4EB)"><img loading="lazy" decoding="async" width="768" height="960" src="img/dr-jay.jpg" alt="梁宰荣院长" style="width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block"></div>
-<div class="float2" style="position:absolute;right:-34px;top:64px;border-radius:22px;padding:16px 22px;background:#2B2238;color:#fff;box-shadow:0 24px 44px -20px rgba(43,34,56,.6)"><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.2em;color:#D8CCD9">SINCE</span><span style="display:block;font-size:34px;font-weight:900;line-height:1.1">2017</span><span style="display:block;font-size:12px;color:#D8CCD9">年起执业</span></div>
-<div style="position:absolute;left:-30px;bottom:40px;border-radius:22px;padding:16px 22px;background:#fff;border:1px solid #EAE3E6;box-shadow:0 24px 44px -20px rgba(43,34,56,.45);display:flex;align-items:center;gap:14px"><span style="font-size:36px;font-weight:900;line-height:1;color:#2B2238">4.9</span><span><span style="display:block;color:#B08A6E;font-size:15px;letter-spacing:2px">★★★★★</span><span style="display:block;font-size:12px;font-weight:700;color:#2B2238">411 则 Google 评价</span></span></div>
-</div>
-<div>
-<span class="lab">✦ Chief Director · 代表院长</span>
-<div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
-<div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰荣 代表院长</div>
-<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">一位医师，从第一张照片到术后追踪</p>
-<p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">乙支大学医学院毕业，2017年开始执业。专注填充与拉提设计，目前担任 TONE's Clinic 江南店代表院长，同时是 Galderma 与 Belotero 的教学讲师。</p>
-<div class="g2" style="gap:12px;margin-top:28px">
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Key Doctor</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Sculptra 舒颜萃</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Faculty</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Galderma G.PLAN</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Trainer</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Belotero 培训讲师</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px;grid-column:1/-1"><span class="lab" style="font-size:10px">大师</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Thermage FLX Master</span></div>
-</div>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a href="https://www.instagram.com/dr.jayzero/" target="_blank" rel="noopener" class="btn gbtn">Instagram @dr.jayzero</a><a href="#contact" class="btn obtn">预约院长咨询</a></div>
-</div>
-</div></section>
-
 <!-- INSIDE -->
 <section class="sec" style="padding:0 0 96px">
 <div class="wrap">
@@ -579,20 +604,20 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 </div></section>
 
 <!-- PROCESS -->
-<section class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
+<section id="expect" class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
 <div class="wrap">
-<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ International Patients</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">第一次来首尔？<span class="glow">交给我们安排</span></h2></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ 疗程流程</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">第一次来？<span class="glow">流程一次看懂</span></h2></div>
+<div class="tl" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><div style="font-size:18px;font-weight:800;margin-top:16px">传送咨询</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">透过 WhatsApp、Instagram、LINE 或微信联络，24小时内回复。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><span class="phase ph0">出发前</span><div style="font-size:18px;font-weight:800;margin-top:16px">传送咨询</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">透过 WhatsApp、Instagram、LINE 或微信联络，24小时内回复。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">02</div><div style="font-size:18px;font-weight:800;margin-top:16px">线上咨询</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">院长亲自查看您的三张照片，说明治疗方案与书面报价。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">02</div><span class="phase ph0">出发前</span><div style="font-size:18px;font-weight:800;margin-top:16px">线上咨询</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">院长亲自查看您的三张照片，说明治疗方案与书面报价。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">03</div><div style="font-size:18px;font-weight:800;margin-top:16px">确认行程</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">寄送术前准备指南，以及仁川机场到诊所的路线。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">03</div><span class="phase ph0">出发前</span><div style="font-size:18px;font-weight:800;margin-top:16px">确认行程</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">寄送术前准备指南，以及仁川机场到诊所的路线。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">04</div><div style="font-size:18px;font-weight:800;margin-top:16px">治疗当天</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">咨询、设计、治疗一次完成，当天即可继续旅程。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">04</div><span class="phase ph1">在首尔</span><div style="font-size:18px;font-weight:800;margin-top:16px">治疗当天</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">咨询、设计、治疗一次完成，当天即可继续旅程。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">05</div><div style="font-size:18px;font-weight:800;margin-top:16px">术后照护</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">回国后拍下三个角度的照片，院长亲自追踪恢复。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">05</div><span class="phase ph2">回国后</span><div style="font-size:18px;font-weight:800;margin-top:16px">术后照护</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">回国后拍下三个角度的照片，院长亲自追踪恢复。</div></div>
 
 </div>
 <div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">

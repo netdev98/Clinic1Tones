@@ -109,6 +109,29 @@ img[data-p]{object-position:50% 22%}
 .tximg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .txfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,244,.85) 0%,rgba(250,246,244,.1) 34%,rgba(250,246,244,.15) 55%,rgba(250,246,244,.94) 100%)}
 .txfade~span{position:relative}
+/* Dec 23 round */
+h1,h2,h3,.h2{text-wrap:balance}p{text-wrap:pretty}
+html[lang="en"] .glow,html[lang="id"] .glow{font-family:'Instrument Serif',serif!important;font-style:italic!important;font-weight:400!important;letter-spacing:0!important}
+html[lang="zh-Hant"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif TC','Noto Sans TC',serif!important;font-weight:700!important;letter-spacing:.02em}
+html[lang="zh-Hans"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif SC','Noto Sans SC',serif!important;font-weight:700!important;letter-spacing:.02em}
+html[lang="ko"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif KR',serif!important;font-weight:700!important;letter-spacing:-.01em}
+header .lsel summary,header a.btn.hb,.hfee{height:44px!important;min-height:44px!important;padding:0 18px!important;align-items:center;font-size:13px!important;box-sizing:border-box;border-radius:999px}
+header .lsel summary{display:inline-flex!important}.hfee{display:inline-flex}
+@media(min-width:1201px){.hfee{display:none!important}}
+@media(max-width:420px){header .lsel summary,.hfee{padding:0 11px!important;font-size:12px!important;height:38px!important;min-height:38px!important}}
+.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important;max-width:1040px;margin-left:auto;margin-right:auto}
+@media(max-width:700px){.cgrid{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}.ctx span{display:-webkit-box!important}.ctx b{font-size:15px!important}}
+.ctx b{font-size:17px}.ctx span{font-size:13px}.ccard{padding:10px!important}
+#concerns .g3>a{overflow:hidden;padding-top:0!important}
+.cimgx{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 6px;height:120px;object-fit:cover}
+.djw{margin-top:56px}.djg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.djg figure{margin:0}.djg img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
+.djg figcaption{font-size:13px;font-weight:700;color:#5B4A6B;margin-top:10px}
+@media(max-width:760px){.djg{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.djg figure{scroll-snap-align:start}}
+.phase{display:inline-block;margin:14px 0 0;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.ph0{background:#F1ECF1;color:#6F6380}.ph1{background:#F3E6DE;color:#8E5F4E}.ph2{background:#E6EEE7;color:#4E6B55}
+.tl{position:relative}
+@media(min-width:1100px){.tl::before{content:"";position:absolute;left:4%;right:4%;top:48px;height:2px;background:linear-gradient(90deg,#D8CCD8,#E7CFC2,#CFDDD1);z-index:0}.tl>div{position:relative;z-index:1}}
 /* calmer look */
 #contact{background:linear-gradient(160deg,#2B2238 0%,#463751 100%)!important;color:#fff!important;padding:44px 40px!important;gap:20px!important}
 #contact .lab{color:#D9B9A8!important}
@@ -226,33 +249,60 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <span>フィラーデザイン</span><span aria-hidden="true">✦</span><span>ULTHERAPY PRIME</span><span aria-hidden="true">✦</span><span>水光 GLASS SKIN</span><span aria-hidden="true">✦</span><span>SCULPTRA</span><span aria-hidden="true">✦</span><span>REJURAN HEALER</span><span aria-hidden="true">✦</span><span>エクソソーム</span><span aria-hidden="true">✦</span><span>PICO LASER</span><span aria-hidden="true">✦</span><span>チタンリフト</span><span aria-hidden="true">✦</span><span>フィラーデザイン</span><span aria-hidden="true">✦</span><span>ULTHERAPY PRIME</span>
 </div></section>
 
+<!-- DOCTOR -->
+<section id="doctor" class="sec" style="position:relative;padding:130px 0">
+<div class="orb" aria-hidden="true" style="width:760px;height:760px;left:-260px;top:0;background:radial-gradient(circle,rgba(228,222,234,.7),rgba(228,222,234,0) 65%)"></div>
+<div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center">
+<div style="position:relative">
+<div style="aspect-ratio:4/5;border-radius:999px 999px 40px 40px;overflow:hidden;border:10px solid rgba(255,255,255,.8);box-shadow:0 50px 90px -40px rgba(90,70,90,.3);background:linear-gradient(160deg,#EFE7E4,#E8E4EB)"><img loading="lazy" decoding="async" width="768" height="960" src="img/dr-jay.jpg" alt="ヤン・ジェヨン院長" style="width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block"></div>
+<div class="float2" style="position:absolute;right:-34px;top:64px;border-radius:22px;padding:16px 22px;background:#2B2238;color:#fff;box-shadow:0 24px 44px -20px rgba(43,34,56,.6)"><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.2em;color:#D8CCD9">SINCE</span><span style="display:block;font-size:34px;font-weight:900;line-height:1.1">2017</span><span style="display:block;font-size:12px;color:#D8CCD9">年から診療</span></div>
+<div style="position:absolute;left:-30px;bottom:40px;border-radius:22px;padding:16px 22px;background:#fff;border:1px solid #EAE3E6;box-shadow:0 24px 44px -20px rgba(43,34,56,.45);display:flex;align-items:center;gap:14px"><span style="font-size:36px;font-weight:900;line-height:1;color:#2B2238">4.9</span><span><span style="display:block;color:#B08A6E;font-size:15px;letter-spacing:2px">★★★★★</span><span style="display:block;font-size:12px;font-weight:700;color:#2B2238">Google クチコミ 411件</span></span></div>
+</div>
+<div>
+<span class="lab">✦ Chief Director・代表院長</span>
+<div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
+<div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰榮 代表院長</div>
+<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">最初の1枚の写真から、術後のフォローまで同じ医師が担当</p>
+<p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">乙支大学医学部卒業、2017年より診療。フィラーとリフトアップのデザインを専門とし、現在は TONE's Clinic 江南店の代表院長。Galderma と Belotero の講師も務めています。</p>
+<div class="g2" style="gap:12px;margin-top:28px">
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Key Doctor</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Sculptra スカルプトラ</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Faculty</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Galderma G.PLAN</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Trainer</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Belotero トレーナー</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px;grid-column:1/-1"><span class="lab" style="font-size:10px">マスター</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Thermage FLX Master</span></div>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a href="https://www.instagram.com/dr.jayzero/" target="_blank" rel="noopener" class="btn gbtn">Instagram @dr.jayzero</a><a href="#contact" class="btn obtn">院長カウンセリングを予約</a></div>
+</div>
+</div><div class="wrap djw"><span class="lab">✦ 診察室にて</span><div class="djg"><figure><img loading="lazy" decoding="async" src="img/dj-consult.jpg" alt="診察室にて — 1対1のカウンセリング" width="760" height="570"><figcaption>1対1のカウンセリング</figcaption></figure><figure><img loading="lazy" decoding="async" src="img/dj-device.jpg" alt="診察室にて — 治療プランを直接説明" width="760" height="570"><figcaption>治療プランを直接説明</figcaption></figure><figure><img loading="lazy" decoding="async" src="img/dj-desk.jpg" alt="診察室にて — 院長の診察室" width="760" height="570"><figcaption>院長の診察室</figcaption></figure></div></div>
+</section>
+
 <!-- CONCERNS -->
 <section id="concerns" class="sec" style="position:relative;padding:110px 0 30px">
 <div class="wrap">
 <div class="split" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start">
 <div style="position:sticky;top:120px"><span class="lab">✦ Start Here</span><h2 class="h2" style="margin:14px 0 16px;font-size:42px;font-weight:900;line-height:1.25">いちばん気になるのは<br><span class="glow">どの部分ですか？</span></h2><p style="margin:0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:420px">どの施術が合うか分からなくても大丈夫。まずはお悩みを選んでください。よくあるプランをご紹介し、カウンセリングで院長があなたの顔立ちに合わせて調整します。</p><a href="#contact" class="btn gbtn" style="margin-top:24px">写真を送って院長に相談 →</a></div>
 <div class="g3" style="gap:14px">
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/rejuran.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">01</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">ほうれい線</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Nasolabial folds</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">おすすめ：フィラーデザイン・Sculptra</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-brow.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">02</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">涙袋のくぼみ・クマ</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Under-eye hollows</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">おすすめ：涙袋フィラー・Rejuran</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-profile.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">03</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">フェイスラインのたるみ</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Jawline & sagging</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">おすすめ：Ultherapy・Onda</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-skin.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">04</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">毛穴・ニキビ跡</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Pores & acne scars</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">おすすめ：Pico・Potenza</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/metacell.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">05</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">くすみ・色ムラ</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Dull, uneven tone</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">おすすめ：ピコ・水光注射</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-silk.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">06</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">小じわ・表情じわ</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Fine lines</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">おすすめ：ボトックス・Restylane</span></a>
@@ -377,7 +427,7 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <div class="wrap">
 <div style="text-align:center;margin-bottom:36px"><span class="lab">✦ Before · After</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">本物の患者さん、<span class="glow">本物のバランス</span></h2></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px"><button type="button" data-filter="all" style="border:1px solid #2B2238;background:#2B2238;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">すべて · 13</button><button type="button" data-filter="fill" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">フィラーデザイン · 6</button><button type="button" data-filter="inj" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">注入治療 · 2</button><button type="button" data-filter="lift" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">リフティング · 3</button><button type="button" data-filter="body" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">顔以外 · 2</button></div>
-<div class="cgrid" data-size="8">
+<div class="cgrid" data-size="4">
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-b.jpg" alt="施術前 — 頬骨とフェイスライン" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
@@ -540,32 +590,6 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <p style="margin:22px 0 0;text-align:center;font-size:12px;color:#6A5E75">中央のハンドルをドラッグして施術前後を比較できます。同じ照明・同じ距離で撮影し、加工はしていません。効果には個人差があります。すべての写真は患者さまの書面同意を得て掲載しています。</p>
 </div></section>
 
-<!-- DOCTOR -->
-<section id="doctor" class="sec" style="position:relative;padding:130px 0">
-<div class="orb" aria-hidden="true" style="width:760px;height:760px;left:-260px;top:0;background:radial-gradient(circle,rgba(228,222,234,.7),rgba(228,222,234,0) 65%)"></div>
-<div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center">
-<div style="position:relative">
-<div style="aspect-ratio:4/5;border-radius:999px 999px 40px 40px;overflow:hidden;border:10px solid rgba(255,255,255,.8);box-shadow:0 50px 90px -40px rgba(90,70,90,.3);background:linear-gradient(160deg,#EFE7E4,#E8E4EB)"><img loading="lazy" decoding="async" width="768" height="960" src="img/dr-jay.jpg" alt="ヤン・ジェヨン院長" style="width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block"></div>
-<div class="float2" style="position:absolute;right:-34px;top:64px;border-radius:22px;padding:16px 22px;background:#2B2238;color:#fff;box-shadow:0 24px 44px -20px rgba(43,34,56,.6)"><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.2em;color:#D8CCD9">SINCE</span><span style="display:block;font-size:34px;font-weight:900;line-height:1.1">2017</span><span style="display:block;font-size:12px;color:#D8CCD9">年から診療</span></div>
-<div style="position:absolute;left:-30px;bottom:40px;border-radius:22px;padding:16px 22px;background:#fff;border:1px solid #EAE3E6;box-shadow:0 24px 44px -20px rgba(43,34,56,.45);display:flex;align-items:center;gap:14px"><span style="font-size:36px;font-weight:900;line-height:1;color:#2B2238">4.9</span><span><span style="display:block;color:#B08A6E;font-size:15px;letter-spacing:2px">★★★★★</span><span style="display:block;font-size:12px;font-weight:700;color:#2B2238">Google クチコミ 411件</span></span></div>
-</div>
-<div>
-<span class="lab">✦ Chief Director・代表院長</span>
-<div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
-<div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰榮 代表院長</div>
-<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">最初の1枚の写真から、術後のフォローまで同じ医師が担当</p>
-<p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">乙支大学医学部卒業、2017年より診療。フィラーとリフトアップのデザインを専門とし、現在は TONE's Clinic 江南店の代表院長。Galderma と Belotero の講師も務めています。</p>
-<div class="g2" style="gap:12px;margin-top:28px">
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Key Doctor</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Sculptra スカルプトラ</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Faculty</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Galderma G.PLAN</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Trainer</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Belotero トレーナー</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px;grid-column:1/-1"><span class="lab" style="font-size:10px">マスター</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Thermage FLX Master</span></div>
-</div>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a href="https://www.instagram.com/dr.jayzero/" target="_blank" rel="noopener" class="btn gbtn">Instagram @dr.jayzero</a><a href="#contact" class="btn obtn">院長カウンセリングを予約</a></div>
-</div>
-</div></section>
-
 <!-- INSIDE -->
 <section class="sec" style="padding:0 0 96px">
 <div class="wrap">
@@ -579,20 +603,20 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 </div></section>
 
 <!-- PROCESS -->
-<section class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
+<section id="expect" class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
 <div class="wrap">
-<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ International Patients</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">はじめてのソウル？<span class="glow">すべてお任せください</span></h2></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ はじめての方へ</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">初めてでも安心、<span class="glow">当日までの流れ</span></h2></div>
+<div class="tl" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><div style="font-size:18px;font-weight:800;margin-top:16px">お問い合わせ</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">WhatsApp・Instagram・LINE・WeChat からご連絡ください。24時間以内に返信します。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><span class="phase ph0">渡航前</span><div style="font-size:18px;font-weight:800;margin-top:16px">お問い合わせ</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">WhatsApp・Instagram・LINE・WeChat からご連絡ください。24時間以内に返信します。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">02</div><div style="font-size:18px;font-weight:800;margin-top:16px">オンライン相談</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">院長が3枚の写真を直接確認し、治療プランとお見積りをご案内します。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">02</div><span class="phase ph0">渡航前</span><div style="font-size:18px;font-weight:800;margin-top:16px">オンライン相談</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">院長が3枚の写真を直接確認し、治療プランとお見積りをご案内します。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">03</div><div style="font-size:18px;font-weight:800;margin-top:16px">日程の確定</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">術前の準備ガイドと、仁川空港からクリニックまでのアクセスをお送りします。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">03</div><span class="phase ph0">渡航前</span><div style="font-size:18px;font-weight:800;margin-top:16px">日程の確定</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">術前の準備ガイドと、仁川空港からクリニックまでのアクセスをお送りします。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">04</div><div style="font-size:18px;font-weight:800;margin-top:16px">施術当日</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">カウンセリング・デザイン・施術を1日で完了。その日のうちに観光も続けられます。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">04</div><span class="phase ph1">ソウルで</span><div style="font-size:18px;font-weight:800;margin-top:16px">施術当日</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">カウンセリング・デザイン・施術を1日で完了。その日のうちに観光も続けられます。</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">05</div><div style="font-size:18px;font-weight:800;margin-top:16px">術後ケア</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">帰国後に3方向から写真を撮って送るだけ。院長が回復を直接フォローします。</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">05</div><span class="phase ph2">帰国後</span><div style="font-size:18px;font-weight:800;margin-top:16px">術後ケア</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">帰国後に3方向から写真を撮って送るだけ。院長が回復を直接フォローします。</div></div>
 
 </div>
 <div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">

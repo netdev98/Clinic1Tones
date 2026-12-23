@@ -98,6 +98,7 @@ a.gbtn:hover,a.gbtn:focus{color:#fff;filter:brightness(1.08)}a.btn[style*="color
 @media(max-width:900px){.txc,.txc:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}.txc:nth-child(even) .txi{order:0}.txc .txt2,.txc:nth-child(even) .txt2{padding:4px 8px 12px}.txc h3{font-size:26px}.chg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.chg{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&amp;display=swap" rel="stylesheet">
 <style>
 header a:has(>.logo-img){align-items:center!important;line-height:0}
 header a>.logo-img~.srf{display:none!important}
@@ -109,6 +110,29 @@ img[data-p]{object-position:50% 22%}
 .tximg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .txfade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,244,.85) 0%,rgba(250,246,244,.1) 34%,rgba(250,246,244,.15) 55%,rgba(250,246,244,.94) 100%)}
 .txfade~span{position:relative}
+/* Dec 23 round */
+h1,h2,h3,.h2{text-wrap:balance}p{text-wrap:pretty}
+html[lang="en"] .glow,html[lang="id"] .glow{font-family:'Instrument Serif',serif!important;font-style:italic!important;font-weight:400!important;letter-spacing:0!important}
+html[lang="zh-Hant"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif TC','Noto Sans TC',serif!important;font-weight:700!important;letter-spacing:.02em}
+html[lang="zh-Hans"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif SC','Noto Sans SC',serif!important;font-weight:700!important;letter-spacing:.02em}
+html[lang="ko"] :is(h1,h2,h3,.h2,.big,.ctx b,.txt2 h3){font-family:'Noto Serif KR',serif!important;font-weight:700!important;letter-spacing:-.01em}
+header .lsel summary,header a.btn.hb,.hfee{height:44px!important;min-height:44px!important;padding:0 18px!important;align-items:center;font-size:13px!important;box-sizing:border-box;border-radius:999px}
+header .lsel summary{display:inline-flex!important}.hfee{display:inline-flex}
+@media(min-width:1201px){.hfee{display:none!important}}
+@media(max-width:420px){header .lsel summary,.hfee{padding:0 11px!important;font-size:12px!important;height:38px!important;min-height:38px!important}}
+.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important;max-width:1040px;margin-left:auto;margin-right:auto}
+@media(max-width:700px){.cgrid{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}.ctx span{display:-webkit-box!important}.ctx b{font-size:15px!important}}
+.ctx b{font-size:17px}.ctx span{font-size:13px}.ccard{padding:10px!important}
+#concerns .g3>a{overflow:hidden;padding-top:0!important}
+.cimgx{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 6px;height:120px;object-fit:cover}
+.djw{margin-top:56px}.djg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.djg figure{margin:0}.djg img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
+.djg figcaption{font-size:13px;font-weight:700;color:#5B4A6B;margin-top:10px}
+@media(max-width:760px){.djg{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.djg figure{scroll-snap-align:start}}
+.phase{display:inline-block;margin:14px 0 0;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.ph0{background:#F1ECF1;color:#6F6380}.ph1{background:#F3E6DE;color:#8E5F4E}.ph2{background:#E6EEE7;color:#4E6B55}
+.tl{position:relative}
+@media(min-width:1100px){.tl::before{content:"";position:absolute;left:4%;right:4%;top:48px;height:2px;background:linear-gradient(90deg,#D8CCD8,#E7CFC2,#CFDDD1);z-index:0}.tl>div{position:relative;z-index:1}}
 /* calmer look */
 #contact{background:linear-gradient(160deg,#2B2238 0%,#463751 100%)!important;color:#fff!important;padding:44px 40px!important;gap:20px!important}
 #contact .lab{color:#D9B9A8!important}
@@ -226,33 +250,60 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <span>필러 디자인</span><span aria-hidden="true">✦</span><span>ULTHERAPY PRIME</span><span aria-hidden="true">✦</span><span>물광 GLASS SKIN</span><span aria-hidden="true">✦</span><span>SCULPTRA</span><span aria-hidden="true">✦</span><span>REJURAN HEALER</span><span aria-hidden="true">✦</span><span>엑소좀</span><span aria-hidden="true">✦</span><span>PICO LASER</span><span aria-hidden="true">✦</span><span>티타늄 리프팅</span><span aria-hidden="true">✦</span><span>필러 디자인</span><span aria-hidden="true">✦</span><span>ULTHERAPY PRIME</span>
 </div></section>
 
+<!-- DOCTOR -->
+<section id="doctor" class="sec" style="position:relative;padding:130px 0">
+<div class="orb" aria-hidden="true" style="width:760px;height:760px;left:-260px;top:0;background:radial-gradient(circle,rgba(228,222,234,.7),rgba(228,222,234,0) 65%)"></div>
+<div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center">
+<div style="position:relative">
+<div style="aspect-ratio:4/5;border-radius:999px 999px 40px 40px;overflow:hidden;border:10px solid rgba(255,255,255,.8);box-shadow:0 50px 90px -40px rgba(90,70,90,.3);background:linear-gradient(160deg,#EFE7E4,#E8E4EB)"><img loading="lazy" decoding="async" width="768" height="960" src="img/dr-jay.jpg" alt="양재영 원장" style="width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block"></div>
+<div class="float2" style="position:absolute;right:-34px;top:64px;border-radius:22px;padding:16px 22px;background:#2B2238;color:#fff;box-shadow:0 24px 44px -20px rgba(43,34,56,.6)"><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.2em;color:#D8CCD9">SINCE</span><span style="display:block;font-size:34px;font-weight:900;line-height:1.1">2017</span><span style="display:block;font-size:12px;color:#D8CCD9">년부터 진료</span></div>
+<div style="position:absolute;left:-30px;bottom:40px;border-radius:22px;padding:16px 22px;background:#fff;border:1px solid #EAE3E6;box-shadow:0 24px 44px -20px rgba(43,34,56,.45);display:flex;align-items:center;gap:14px"><span style="font-size:36px;font-weight:900;line-height:1;color:#2B2238">4.9</span><span><span style="display:block;color:#B08A6E;font-size:15px;letter-spacing:2px">★★★★★</span><span style="display:block;font-size:12px;font-weight:700;color:#2B2238">구글 리뷰 411개</span></span></div>
+</div>
+<div>
+<span class="lab">✦ Chief Director · 대표원장</span>
+<div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
+<div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰榮 代表院長</div>
+<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">첫 사진부터 사후 관리까지, 한 명의 의사가</p>
+<p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">을지대학교 의과대학 졸업, 2017년부터 진료. 필러·리프팅 디자인에 집중하며 톤즈의원 강남점 대표원장이자 갈더마·벨로테로 교육 강사입니다.</p>
+<div class="g2" style="gap:12px;margin-top:28px">
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Key Doctor</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">스컬트라</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Faculty</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Galderma G.PLAN</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Trainer</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">벨로테로 트레이너</span></div>
+<div class="glass" style="border-radius:22px;padding:16px 18px;grid-column:1/-1"><span class="lab" style="font-size:10px">마스터</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Thermage FLX Master</span></div>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a href="https://www.instagram.com/dr.jayzero/" target="_blank" rel="noopener" class="btn gbtn">Instagram @dr.jayzero</a><a href="#contact" class="btn obtn">원장 상담 예약</a></div>
+</div>
+</div><div class="wrap djw"><span class="lab">✦ 진료실에서</span><div class="djg"><figure><img loading="lazy" decoding="async" src="img/dj-consult.jpg" alt="진료실에서 — 1:1 상담" width="760" height="570"><figcaption>1:1 상담</figcaption></figure><figure><img loading="lazy" decoding="async" src="img/dj-device.jpg" alt="진료실에서 — 치료 계획을 직접 설명" width="760" height="570"><figcaption>치료 계획을 직접 설명</figcaption></figure><figure><img loading="lazy" decoding="async" src="img/dj-desk.jpg" alt="진료실에서 — 원장의 진료실" width="760" height="570"><figcaption>원장의 진료실</figcaption></figure></div></div>
+</section>
+
 <!-- CONCERNS -->
 <section id="concerns" class="sec" style="position:relative;padding:110px 0 30px">
 <div class="wrap">
 <div class="split" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start">
 <div style="position:sticky;top:120px"><span class="lab">✦ Start Here</span><h2 class="h2" style="margin:14px 0 16px;font-size:52px;font-weight:900;line-height:1.15">가장 신경 쓰이는 곳은<br><span class="glow">어디인가요?</span></h2><p style="margin:0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:420px">어떤 시술이 필요한지 모르는 것은 당연합니다. 고민을 고르시면 일반적인 방법을 안내하고, 상담 시 원장이 얼굴에 맞게 조정합니다.</p><a href="#contact" class="btn gbtn" style="margin-top:24px">사진으로 원장 상담 받기 →</a></div>
 <div class="g3" style="gap:14px">
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/rejuran.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">01</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">팔자주름</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Nasolabial folds</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">추천: 필러 디자인 · 스컬트라</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-brow.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">02</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">눈밑 꺼짐·다크서클</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Under-eye hollows</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">추천: 눈밑 필러 · 리쥬란</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-profile.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">03</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">턱선 처짐</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Jawline & sagging</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">추천: 울쎄라 · 온다</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-skin.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">04</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">모공·여드름 흉터</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Pores & acne scars</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">추천: 피코 · 포텐자</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/metacell.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">05</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">칙칙함·톤 불균형</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Dull, uneven tone</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">추천: 피코토닝 · 스킨부스터</span></a>
-<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px">
+<a href="#treatments" class="glass" style="border-radius:26px;padding:22px;display:flex;flex-direction:column;gap:10px"><img class="cimgx" loading="lazy" decoding="async" src="img/tx-silk.jpg" alt="" width="600" height="300">
 <span style="display:flex;justify-content:space-between;align-items:center"><span style="width:40px;height:40px;border-radius:14px;background:#F1ECF1;color:#6F6380;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">06</span><span aria-hidden="true" style="font-size:18px;color:#6F6380">↗</span></span>
 <span style="font-size:20px;font-weight:900">잔주름·표정주름</span><span style="font-size:12px;color:#6A5E75;letter-spacing:.06em">Fine lines</span>
 <span style="font-size:13px;font-weight:700;color:#5B4A6B;padding-top:10px;border-top:1px dashed #E3DADF">추천: 보톡스 · 레스틸렌</span></a>
@@ -377,7 +428,7 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <div class="wrap">
 <div style="text-align:center;margin-bottom:36px"><span class="lab">✦ Before · After</span><h2 class="h2" style="margin:14px 0 0;font-size:56px;font-weight:900">실제 환자, <span class="glow">실제 밸런스</span></h2></div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px"><button type="button" data-filter="all" style="border:1px solid #2B2238;background:#2B2238;color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">전체 · 13</button><button type="button" data-filter="fill" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">필러 디자인 · 6</button><button type="button" data-filter="inj" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">주사 시술 · 2</button><button type="button" data-filter="lift" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">리프팅 · 3</button><button type="button" data-filter="body" style="border:1px solid #fff;background:rgba(255,255,255,.8);color:#5B4A6B;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit">얼굴 외 · 2</button></div>
-<div class="cgrid" data-size="8">
+<div class="cgrid" data-size="4">
 <div class="ccard" data-cat="fill">
 <div class="cimg">
 <img loading="lazy" decoding="async" width="675" height="600" src="img/c-d01-1-b.jpg" alt="시술 전 — 광대·턱선" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none">
@@ -540,32 +591,6 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 <p style="margin:22px 0 0;text-align:center;font-size:12px;color:#6A5E75">가운데 손잡이를 드래그해 전후를 비교하세요. 같은 조명·거리에서 촬영했고 보정하지 않았습니다. 결과는 개인마다 다르며 모든 사진은 환자의 서면 동의를 받았습니다.</p>
 </div></section>
 
-<!-- DOCTOR -->
-<section id="doctor" class="sec" style="position:relative;padding:130px 0">
-<div class="orb" aria-hidden="true" style="width:760px;height:760px;left:-260px;top:0;background:radial-gradient(circle,rgba(228,222,234,.7),rgba(228,222,234,0) 65%)"></div>
-<div class="wrap split" style="position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center">
-<div style="position:relative">
-<div style="aspect-ratio:4/5;border-radius:999px 999px 40px 40px;overflow:hidden;border:10px solid rgba(255,255,255,.8);box-shadow:0 50px 90px -40px rgba(90,70,90,.3);background:linear-gradient(160deg,#EFE7E4,#E8E4EB)"><img loading="lazy" decoding="async" width="768" height="960" src="img/dr-jay.jpg" alt="양재영 원장" style="width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block"></div>
-<div class="float2" style="position:absolute;right:-34px;top:64px;border-radius:22px;padding:16px 22px;background:#2B2238;color:#fff;box-shadow:0 24px 44px -20px rgba(43,34,56,.6)"><span style="display:block;font-size:11px;font-weight:700;letter-spacing:.2em;color:#D8CCD9">SINCE</span><span style="display:block;font-size:34px;font-weight:900;line-height:1.1">2017</span><span style="display:block;font-size:12px;color:#D8CCD9">년부터 진료</span></div>
-<div style="position:absolute;left:-30px;bottom:40px;border-radius:22px;padding:16px 22px;background:#fff;border:1px solid #EAE3E6;box-shadow:0 24px 44px -20px rgba(43,34,56,.45);display:flex;align-items:center;gap:14px"><span style="font-size:36px;font-weight:900;line-height:1;color:#2B2238">4.9</span><span><span style="display:block;color:#B08A6E;font-size:15px;letter-spacing:2px">★★★★★</span><span style="display:block;font-size:12px;font-weight:700;color:#2B2238">구글 리뷰 411개</span></span></div>
-</div>
-<div>
-<span class="lab">✦ Chief Director · 대표원장</span>
-<div class="big" style="font-size:96px;font-weight:900;line-height:1;margin:18px 0 8px;letter-spacing:-.02em">Dr. Jay <span class="srf glow" style="font-style:italic;font-weight:400;font-size:110px">Jayzero</span></div>
-<div style="font-size:18px;font-weight:700;letter-spacing:.3em;color:#6A5E75">梁宰榮 代表院長</div>
-<p class="srf" style="margin:32px 0 0;font-size:34px;line-height:1.4;font-style:italic">첫 사진부터 사후 관리까지, 한 명의 의사가</p>
-<p style="margin:20px 0 0;font-size:15px;line-height:1.9;color:#5B4A6B;max-width:560px">을지대학교 의과대학 졸업, 2017년부터 진료. 필러·리프팅 디자인에 집중하며 톤즈의원 강남점 대표원장이자 갈더마·벨로테로 교육 강사입니다.</p>
-<div class="g2" style="gap:12px;margin-top:28px">
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Award</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Restylane MASTER 2026</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Key Doctor</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">스컬트라</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Faculty</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Galderma G.PLAN</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px"><span class="lab" style="font-size:10px">Trainer</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">벨로테로 트레이너</span></div>
-<div class="glass" style="border-radius:22px;padding:16px 18px;grid-column:1/-1"><span class="lab" style="font-size:10px">마스터</span><span style="display:block;font-size:17px;font-weight:800;margin-top:4px">Thermage FLX Master</span></div>
-</div>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a href="https://www.instagram.com/dr.jayzero/" target="_blank" rel="noopener" class="btn gbtn">Instagram @dr.jayzero</a><a href="#contact" class="btn obtn">원장 상담 예약</a></div>
-</div>
-</div></section>
-
 <!-- INSIDE -->
 <section class="sec" style="padding:0 0 96px">
 <div class="wrap">
@@ -579,20 +604,20 @@ section[aria-label][style*="rotate"] div[style*="white-space:nowrap"]{font-size:
 </div></section>
 
 <!-- PROCESS -->
-<section class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
+<section id="expect" class="sec" style="position:relative;padding:96px 0;background:linear-gradient(180deg,#F8F4F1,#F3F1F3)">
 <div class="wrap">
-<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ International Patients</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">서울이 처음이신가요? <span class="glow">저희가 안내합니다</span></h2></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+<div style="text-align:center;margin-bottom:52px"><span class="lab">✦ 처음 오시는 분께</span><h2 class="h2" style="margin:14px 0 0;font-size:52px;font-weight:900">처음이신가요? <span class="glow">진행 과정을 안내합니다</span></h2></div>
+<div class="tl" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><div style="font-size:18px;font-weight:800;margin-top:16px">문의 보내기</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">WhatsApp·Instagram·LINE·WeChat으로 문의하시면 24시간 내 답변드립니다.</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">01</div><span class="phase ph0">출국 전</span><div style="font-size:18px;font-weight:800;margin-top:16px">문의 보내기</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">WhatsApp·Instagram·LINE·WeChat으로 문의하시면 24시간 내 답변드립니다.</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">02</div><div style="font-size:18px;font-weight:800;margin-top:16px">온라인 상담</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">원장이 사진 3장을 직접 보고 시술 계획과 서면 견적을 안내합니다.</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">02</div><span class="phase ph0">출국 전</span><div style="font-size:18px;font-weight:800;margin-top:16px">온라인 상담</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">원장이 사진 3장을 직접 보고 시술 계획과 서면 견적을 안내합니다.</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">03</div><div style="font-size:18px;font-weight:800;margin-top:16px">일정 확정</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">시술 전 안내문과 인천공항에서 오시는 길을 보내드립니다.</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">03</div><span class="phase ph0">출국 전</span><div style="font-size:18px;font-weight:800;margin-top:16px">일정 확정</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">시술 전 안내문과 인천공항에서 오시는 길을 보내드립니다.</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">04</div><div style="font-size:18px;font-weight:800;margin-top:16px">시술 당일</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">상담·디자인·시술을 한 번에, 당일 일정을 이어가실 수 있습니다.</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">04</div><span class="phase ph1">서울에서</span><div style="font-size:18px;font-weight:800;margin-top:16px">시술 당일</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">상담·디자인·시술을 한 번에, 당일 일정을 이어가실 수 있습니다.</div></div>
 
-<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">05</div><div style="font-size:18px;font-weight:800;margin-top:16px">사후 관리</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">귀국 후 세 방향 사진을 보내시면 원장이 직접 회복을 확인합니다.</div></div>
+<div class="glass" style="border-radius:28px;padding:24px"><div style="width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#8E7470,#6F6380);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900">05</div><span class="phase ph2">귀국 후</span><div style="font-size:18px;font-weight:800;margin-top:16px">사후 관리</div><div style="font-size:14px;line-height:1.8;color:#5B4A6B;margin-top:6px">귀국 후 세 방향 사진을 보내시면 원장이 직접 회복을 확인합니다.</div></div>
 
 </div>
 <div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
